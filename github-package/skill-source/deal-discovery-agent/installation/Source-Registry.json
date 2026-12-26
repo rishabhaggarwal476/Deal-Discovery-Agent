@@ -1,0 +1,3065 @@
+{
+"version": 2,
+"items": {
+"yourstory": {
+"n": "YourStory",
+"u": "https://yourstory.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"inc42": {
+"n": "Inc42",
+"u": "https://inc42.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"entrackr": {
+"n": "Entrackr",
+"u": "https://entrackr.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"indian-startup-news": {
+"n": "Indian Startup News",
+"u": "https://indianstartupnews.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"startuptalky": {
+"n": "StartupTalky",
+"u": "https://startuptalky.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"launchbase": {
+"n": "Launchbase",
+"u": "https://launchbase.in",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"startupfeed": {
+"n": "StartupFeed",
+"u": "https://startupfeed.in",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"bw-disrupt": {
+"n": "BW Disrupt",
+"u": "https://www.bwdisrupt.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"finsmes": {
+"n": "FinSMEs",
+"u": "https://www.finsmes.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"tice-news": {
+"n": "TICE News",
+"u": "https://www.tice.news",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"economic-times": {
+"n": "Economic Times",
+"u": "https://economictimes.indiatimes.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2,
+"alias": [
+"The Economic Times",
+"ET"
+]
+},
+"ettech": {
+"n": "ETtech",
+"u": "https://economictimes.indiatimes.com/tech",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"mint": {
+"n": "Mint",
+"u": "https://www.livemint.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"business-standard": {
+"n": "Business Standard",
+"u": "https://www.business-standard.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"financial-express": {
+"n": "Financial Express",
+"u": "https://www.financialexpress.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"business-today": {
+"n": "Business Today",
+"u": "https://www.businesstoday.in",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"the-business-times": {
+"n": "The Business Times",
+"u": "https://www.businesstimes.com.sg",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"the-hindu-businessline": {
+"n": "The Hindu BusinessLine",
+"u": "https://www.thehindubusinessline.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"moneycontrol": {
+"n": "Moneycontrol",
+"u": "https://www.moneycontrol.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"forbes-india": {
+"n": "Forbes India",
+"u": "https://www.forbesindia.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"techcrunch": {
+"n": "TechCrunch",
+"u": "https://techcrunch.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"reuters": {
+"n": "Reuters",
+"u": "https://www.reuters.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"entrepreneur-india": {
+"n": "Entrepreneur India",
+"u": "https://www.entrepreneur.com/en-in",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"cnbc-tv18": {
+"n": "CNBC-TV18",
+"u": "https://www.cnbctv18.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"fortune-india": {
+"n": "Fortune India",
+"u": "https://www.fortuneindia.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"medianama": {
+"n": "Medianama",
+"u": "https://www.medianama.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"pulse-2-0": {
+"n": "Pulse 2.0",
+"u": "https://pulse2.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"the-ken": {
+"n": "The Ken",
+"u": "https://the-ken.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Yes",
+"p": 2
+},
+"the-morning-context": {
+"n": "The Morning Context",
+"u": "https://themorningcontext.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Yes",
+"p": 2
+},
+"vccircle": {
+"n": "VCCircle",
+"u": "https://www.vccircle.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Yes",
+"p": 2
+},
+"dealstreetasia": {
+"n": "DealStreetAsia",
+"u": "https://www.dealstreetasia.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Yes",
+"p": 2
+},
+"biospectrum-india": {
+"n": "BioSpectrum India",
+"u": "https://www.biospectrumindia.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"ethealthworld": {
+"n": "ETHealthworld",
+"u": "https://health.economictimes.indiatimes.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"express-healthcare": {
+"n": "Express Healthcare",
+"u": "https://www.expresshealthcare.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"express-pharma": {
+"n": "Express Pharma",
+"u": "https://www.expresspharma.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"ehealth-magazine": {
+"n": "eHealth Magazine",
+"u": "https://ehealth.eletsonline.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"medical-dialogues": {
+"n": "Medical Dialogues",
+"u": "https://medicaldialogues.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"pharmabiz": {
+"n": "Pharmabiz",
+"u": "https://www.pharmabiz.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"healthcare-radius": {
+"n": "Healthcare Radius",
+"u": "https://www.healthcareradius.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"medtech-dive": {
+"n": "MedTech Dive",
+"u": "https://www.medtechdive.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"fierce-biotech": {
+"n": "Fierce Biotech",
+"u": "https://www.fiercebiotech.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"fierce-pharma": {
+"n": "Fierce Pharma",
+"u": "https://www.fiercepharma.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"stat-news": {
+"n": "STAT News",
+"u": "https://www.statnews.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"bioworld": {
+"n": "BioWorld",
+"u": "https://www.bioworld.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"pharmatimes": {
+"n": "PharmaTimes",
+"u": "https://pharmatimes.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"apollo-hospitals": {
+"n": "Apollo Hospitals",
+"u": "https://www.apollohospitals.com/media-contacts",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"narayana-health": {
+"n": "Narayana Health",
+"u": "https://www.narayanahealth.org/news-media",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"manipal-hospitals": {
+"n": "Manipal Hospitals",
+"u": "https://www.manipalhospitals.com/media/press-release/",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"fortis-healthcare": {
+"n": "Fortis Healthcare",
+"u": "https://www.fortishealthcare.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"max-healthcare": {
+"n": "Max Healthcare",
+"u": "https://www.maxhealthcare.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"aiims": {
+"n": "AIIMS",
+"u": "https://www.aiims.edu",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"cmc-vellore": {
+"n": "CMC Vellore",
+"u": "https://www.cmch-vellore.edu",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"tata-memorial-centre": {
+"n": "Tata Memorial Centre",
+"u": "https://tmc.gov.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"analytics-india-magazine": {
+"n": "Analytics India Magazine",
+"u": "https://analyticsindiamag.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"aim-research": {
+"n": "AIM Research",
+"u": "https://aimresearch.co",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"nasscom": {
+"n": "NASSCOM",
+"u": "https://nasscom.in",
+"g": "Consulting and industry reports",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"saasboomi": {
+"n": "SaaSBoomi",
+"u": "https://saasboomi.org",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"the-product-folks": {
+"n": "The Product Folks",
+"u": "https://www.theproductfolks.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"et-cio": {
+"n": "ET CIO",
+"u": "https://cio.economictimes.indiatimes.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"venturebeat": {
+"n": "VentureBeat",
+"u": "https://venturebeat.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"mit-technology-review": {
+"n": "MIT Technology Review",
+"u": "https://www.technologyreview.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"hugging-face-company-pages": {
+"n": "Hugging Face company pages",
+"u": "https://huggingface.co",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"github-organisation-pages": {
+"n": "GitHub organisation pages",
+"u": "https://github.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"product-hunt": {
+"n": "Product Hunt",
+"u": "https://www.producthunt.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"the-deep-tech": {
+"n": "The Deep Tech",
+"u": "https://thedeeptech.in",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"electronics-for-you": {
+"n": "Electronics For You",
+"u": "https://www.electronicsforu.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"EFY"
+]
+},
+"electronicsb2b": {
+"n": "ElectronicsB2B",
+"u": "https://www.electronicsb2b.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"ee-times": {
+"n": "EE Times",
+"u": "https://www.eetimes.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"semiconductor-engineering": {
+"n": "Semiconductor Engineering",
+"u": "https://semiengineering.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"the-robot-report": {
+"n": "The Robot Report",
+"u": "https://www.therobotreport.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"spacenews": {
+"n": "SpaceNews",
+"u": "https://spacenews.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"world-nuclear-news": {
+"n": "World Nuclear News",
+"u": "https://www.world-nuclear-news.org",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"semiconductor-today": {
+"n": "Semiconductor Today",
+"u": "https://www.semiconductor-today.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"ieee-spectrum": {
+"n": "IEEE Spectrum",
+"u": "https://spectrum.ieee.org",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"robotics-business-review": {
+"n": "Robotics Business Review",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"robotics-24-7": {
+"n": "Robotics 24/7",
+"u": "https://www.robotics247.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"automation-world": {
+"n": "Automation World",
+"u": "https://www.automationworld.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"photonics-media": {
+"n": "Photonics Media",
+"u": "https://www.photonics.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"optics-org": {
+"n": "Optics.org",
+"u": "https://optics.org",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"manufacturing-today-india": {
+"n": "Manufacturing Today India",
+"u": "https://www.manufacturingtodayindia.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"evertiq": {
+"n": "Evertiq",
+"u": "https://evertiq.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"esg-today": {
+"n": "ESG Today",
+"u": "https://www.esgtoday.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"newzino": {
+"n": "Newzino",
+"u": "https://newzino.com",
+"g": "Enterprise AI and DeepTech",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"press-information-bureau": {
+"n": "Press Information Bureau",
+"u": "https://www.pib.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"PIB"
+]
+},
+"startup-india": {
+"n": "Startup India",
+"u": "https://www.startupindia.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"technology-development-board": {
+"n": "Technology Development Board",
+"u": "https://tdb.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"atal-innovation-mission": {
+"n": "Atal Innovation Mission",
+"u": "https://aim.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"dpiit": {
+"n": "DPIIT",
+"u": "https://dpiit.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"department-of-science-and-technology": {
+"n": "Department of Science and Technology",
+"u": "https://dst.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"birac": {
+"n": "BIRAC",
+"u": "https://birac.nic.in",
+"g": "Government and grants",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"department-of-biotechnology": {
+"n": "Department of Biotechnology",
+"u": "https://dbtindia.gov.in",
+"g": "Government and grants",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"icmr": {
+"n": "ICMR",
+"u": "https://www.icmr.gov.in",
+"g": "Government and grants",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"national-health-mission-innovation": {
+"n": "National Health Mission innovation",
+"u": "https://nhm.gov.in",
+"g": "Government and grants",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"google-org": {
+"n": "Google.org",
+"u": "https://www.google.org",
+"g": "Government and grants",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"indiaai-mission": {
+"n": "IndiaAI Mission",
+"u": "https://indiaai.gov.in",
+"g": "Government and grants",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"IndiaAI"
+]
+},
+"meity": {
+"n": "MeitY",
+"u": "https://www.meity.gov.in",
+"g": "Government and grants",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"meity-startup-hub": {
+"n": "MeitY Startup Hub",
+"u": "https://msh.meity.gov.in",
+"g": "Government and grants",
+"s": [
+"AI and Enterprise Technology"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"india-semiconductor-mission": {
+"n": "India Semiconductor Mission",
+"u": "https://ism.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"design-linked-incentive-scheme": {
+"n": "Design Linked Incentive scheme",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "nolink"
+},
+"chips-to-startup-programme": {
+"n": "Chips to Startup programme",
+"u": "https://c2s.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"idex": {
+"n": "iDEX",
+"u": "https://idex.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"defence-india-startup-challenge": {
+"n": "Defence India Startup Challenge",
+"u": "https://idex.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"drdo-commercialisation": {
+"n": "DRDO commercialisation",
+"u": "https://www.drdo.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"in-space": {
+"n": "IN-SPACe",
+"u": "https://www.inspace.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"isro-commercialisation": {
+"n": "ISRO commercialisation",
+"u": "https://www.isro.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"ISRO"
+]
+},
+"national-quantum-mission": {
+"n": "National Quantum Mission",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "nolink"
+},
+"technology-innovation-hubs": {
+"n": "Technology Innovation Hubs",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "nolink"
+},
+"department-of-atomic-energy": {
+"n": "Department of Atomic Energy",
+"u": "https://dae.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"karnataka-elevate": {
+"n": "Karnataka ELEVATE",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"kerala-startup-mission": {
+"n": "Kerala Startup Mission",
+"u": "https://startupmission.kerala.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"t-hub": {
+"n": "T-Hub",
+"u": "https://t-hub.co",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"startuptn": {
+"n": "StartupTN",
+"u": "https://startuptn.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"maharashtra-state-innovation-society": {
+"n": "Maharashtra State Innovation Society",
+"u": "https://msins.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"other-state-startup-missions": {
+"n": "Other state startup missions",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"note": "A kind of page, not one address. Runs search for it by name.",
+"a": "nolink"
+},
+"indian-institute-of-science": {
+"n": "Indian Institute of Science",
+"u": "https://iisc.ac.in",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"IISc"
+]
+},
+"iit-madras-incubation-cell": {
+"n": "IIT Madras Incubation Cell",
+"u": "https://incubation.iitm.ac.in",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"iit-madras-research-park": {
+"n": "IIT Madras Research Park",
+"u": "https://respark.iitm.ac.in",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"iit-bombay-sine": {
+"n": "IIT Bombay SINE",
+"u": "https://sineiitb.org",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"iit-delhi-fitt": {
+"n": "IIT Delhi FITT",
+"u": "https://fitt-iitd.in",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"iit-kanpur-siic": {
+"n": "IIT Kanpur SIIC",
+"u": "https://siicincubator.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"iiit-hyderabad": {
+"n": "IIIT Hyderabad",
+"u": "https://cie.iiit.ac.in",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"iit-hyderabad": {
+"n": "IIT Hyderabad",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"iit-kharagpur": {
+"n": "IIT Kharagpur",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"iit-roorkee": {
+"n": "IIT Roorkee",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"iit-guwahati": {
+"n": "IIT Guwahati",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"bits-pilani-incubators": {
+"n": "BITS Pilani incubators",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"university-technology-transfer-offices": {
+"n": "University technology transfer offices",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"note": "A kind of page, not one address. Runs search for it by name.",
+"a": "nolink"
+},
+"csir-laboratories": {
+"n": "CSIR laboratories",
+"u": "https://www.csir.res.in",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"c-camp": {
+"n": "C-CAMP",
+"u": "https://www.ccamp.res.in",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"venture-center-pune": {
+"n": "Venture Center Pune",
+"u": "https://www.venturecenter.co.in",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"Venture Center"
+]
+},
+"ikp-knowledge-park": {
+"n": "IKP Knowledge Park",
+"u": "https://www.ikpknowledgepark.com",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"IKP"
+]
+},
+"aic-ccmb": {
+"n": "AIC-CCMB",
+"u": "https://aic.ccmb.res.in",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"niper-institutions": {
+"n": "NIPER institutions",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"ncbs": {
+"n": "NCBS",
+"u": "https://www.ncbs.res.in",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"instem": {
+"n": "inStem",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"jncasr": {
+"n": "JNCASR",
+"u": "https://www.jncasr.ac.in",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"thsti": {
+"n": "THSTI",
+"u": "https://thsti.res.in",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"htic-medtech-incubator": {
+"n": "HTIC MedTech Incubator",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"amtz-medivalley": {
+"n": "AMTZ MediValley",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"institute-for-plasma-research": {
+"n": "Institute for Plasma Research",
+"u": "https://www.ipr.res.in",
+"g": "Early discovery",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"y-combinator": {
+"n": "Y Combinator",
+"u": "https://www.ycombinator.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"antler": {
+"n": "Antler",
+"u": "https://www.antler.co",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"entrepreneur-first": {
+"n": "Entrepreneur First",
+"u": "https://www.joinef.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"accel-atoms": {
+"n": "Accel Atoms",
+"u": "https://atoms.accel.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"peak-xv-surge": {
+"n": "Peak XV Surge",
+"u": "https://www.surgeahead.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"techstars": {
+"n": "Techstars",
+"u": "https://www.techstars.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"google-for-startups": {
+"n": "Google for Startups",
+"u": "https://startup.google.com",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"microsoft-for-startups": {
+"n": "Microsoft for Startups",
+"u": "https://www.microsoft.com/startups",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"aws-accelerator-programmes": {
+"n": "AWS accelerator programmes",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"nvidia-inception": {
+"n": "NVIDIA Inception",
+"u": "https://www.nvidia.com/startups",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"axilor": {
+"n": "Axilor",
+"u": "https://axilor.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"medtech-innovator": {
+"n": "MedTech Innovator",
+"u": "https://medtechinnovator.org",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"villgro": {
+"n": "Villgro",
+"u": "https://villgro.org",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"social-alpha": {
+"n": "Social Alpha",
+"u": "https://www.socialalpha.org",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"accel": {
+"n": "Accel",
+"u": "https://www.accel.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"peak-xv-partners": {
+"n": "Peak XV Partners",
+"u": "https://www.peakxv.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"alias": [
+"Peak XV"
+]
+},
+"nexus-venture-partners": {
+"n": "Nexus Venture Partners",
+"u": "https://nexusvp.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"elevation-capital": {
+"n": "Elevation Capital",
+"u": "https://elevationcapital.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"lightspeed": {
+"n": "Lightspeed",
+"u": "https://lsvp.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"3one4-capital": {
+"n": "3one4 Capital",
+"u": "https://3one4capital.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"blume-ventures": {
+"n": "Blume Ventures",
+"u": "https://blume.vc",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"stellaris-venture-partners": {
+"n": "Stellaris Venture Partners",
+"u": "https://www.stellarisvp.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"chiratae-ventures": {
+"n": "Chiratae Ventures",
+"u": "https://www.chiratae.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"kalaari-capital": {
+"n": "Kalaari Capital",
+"u": "https://www.kalaari.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"india-quotient": {
+"n": "India Quotient",
+"u": "https://www.indiaquotient.in",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"arkam-ventures": {
+"n": "Arkam Ventures",
+"u": "https://arkamvc.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"athera-venture-partners": {
+"n": "Athera Venture Partners",
+"u": "https://www.atheravp.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"exfinity-venture-partners": {
+"n": "Exfinity Venture Partners",
+"u": "https://www.exfinityventures.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"z47": {
+"n": "Z47",
+"u": "https://www.z47.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"indian-angel-network": {
+"n": "Indian Angel Network",
+"u": "https://www.indianangelnetwork.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"omnivore": {
+"n": "Omnivore",
+"u": "https://www.omnivore.vc",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"capital-a": {
+"n": "Capital-A",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"growx-ventures": {
+"n": "growX Ventures",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"speciale-invest": {
+"n": "Speciale Invest",
+"u": "https://specialeinvest.com",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"pi-ventures": {
+"n": "pi Ventures",
+"u": "https://www.piventures.in",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"inflexor-ventures": {
+"n": "Inflexor Ventures",
+"u": "https://www.inflexor.vc",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"yournest": {
+"n": "YourNest",
+"u": "https://www.yournest.in",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"bharat-innovation-fund": {
+"n": "Bharat Innovation Fund",
+"u": "https://bharatinnovationfund.com",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"ideaspring-capital": {
+"n": "Ideaspring Capital",
+"u": "https://www.ideaspringcap.com",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"ankur-capital": {
+"n": "Ankur Capital",
+"u": "https://www.ankurcapital.com",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"avaana-capital": {
+"n": "Avaana Capital",
+"u": "https://avaanacapital.com",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"transition-vc": {
+"n": "Transition VC",
+"u": "https://www.transitionvc.in",
+"g": "VC and PE investors",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"healthquad": {
+"n": "HealthQuad",
+"u": "https://healthquad.in",
+"g": "VC and PE investors",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"healthkois": {
+"n": "HealthKois",
+"u": "https://healthkois.com",
+"g": "VC and PE investors",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"eight-roads-ventures": {
+"n": "Eight Roads Ventures",
+"u": "https://eightroads.com",
+"g": "VC and PE investors",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"Eight Roads"
+]
+},
+"andreessen-horowitz": {
+"n": "Andreessen Horowitz",
+"u": "https://a16z.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"alias": [
+"a16z"
+]
+},
+"sequoia-capital": {
+"n": "Sequoia Capital",
+"u": "https://sequoiacap.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"founders-fund": {
+"n": "Founders Fund",
+"u": "https://foundersfund.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"lux-capital": {
+"n": "Lux Capital",
+"u": "https://www.luxcapital.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"khosla-ventures": {
+"n": "Khosla Ventures",
+"u": "https://www.khoslaventures.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"dcvc": {
+"n": "DCVC",
+"u": "https://www.dcvc.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"eclipse": {
+"n": "Eclipse",
+"u": "https://eclipse.capital",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"general-catalyst": {
+"n": "General Catalyst",
+"u": "https://www.generalcatalyst.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"bessemer-venture-partners": {
+"n": "Bessemer Venture Partners",
+"u": "https://www.bvp.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"alias": [
+"Bessemer"
+]
+},
+"innovation-endeavors": {
+"n": "Innovation Endeavors",
+"u": "https://www.innovationendeavors.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"playground-global": {
+"n": "Playground Global",
+"u": "https://playground.global",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"sosv": {
+"n": "SOSV",
+"u": "https://sosv.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"tdk-ventures": {
+"n": "TDK Ventures",
+"u": "https://tdk-ventures.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"applied-ventures": {
+"n": "Applied Ventures",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "nolink"
+},
+"intel-capital": {
+"n": "Intel Capital",
+"u": "https://www.intelcapital.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"nvidia-nventures": {
+"n": "NVIDIA NVentures",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "nolink"
+},
+"google-patents": {
+"n": "Google Patents",
+"u": "https://patents.google.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"alias": [
+"Public patent records"
+]
+},
+"indian-patent-office": {
+"n": "Indian Patent Office",
+"u": "https://ipindia.gov.in",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"wipo-patentscope": {
+"n": "WIPO PATENTSCOPE",
+"u": "https://patentscope.wipo.int",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"espacenet": {
+"n": "Espacenet",
+"u": "https://worldwide.espacenet.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"clinical-trials-registry-india": {
+"n": "Clinical Trials Registry India",
+"u": "https://ctri.nic.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"alias": [
+"CTRI"
+]
+},
+"clinicaltrials-gov": {
+"n": "ClinicalTrials.gov",
+"u": "https://clinicaltrials.gov",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"cdsco": {
+"n": "CDSCO",
+"u": "https://cdsco.gov.in",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"us-fda-databases": {
+"n": "US FDA databases",
+"u": "https://www.fda.gov",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"central-public-procurement-portal": {
+"n": "Central Public Procurement Portal",
+"u": "https://eprocure.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"government-e-marketplace": {
+"n": "Government e-Marketplace",
+"u": "https://gem.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"linkedin-public-posts": {
+"n": "LinkedIn public posts",
+"u": "https://www.linkedin.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"alias": [
+"LinkedIn"
+]
+},
+"wellfound": {
+"n": "Wellfound",
+"u": "https://wellfound.com",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"cutshort": {
+"n": "Cutshort",
+"u": "https://cutshort.io",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"company-career-pages": {
+"n": "Company career pages",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"note": "A kind of page, not one address. Runs search for it by name.",
+"alias": [
+"Company hiring pages"
+],
+"a": "nolink"
+},
+"semicon-india": {
+"n": "SEMICON India",
+"u": "https://www.semiconindia.org",
+"g": "Early discovery",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"aero-india": {
+"n": "Aero India",
+"u": "https://www.aeroindia.gov.in",
+"g": "Early discovery",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"bengaluru-tech-summit": {
+"n": "Bengaluru Tech Summit",
+"g": "Early discovery",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"india-space-congress": {
+"n": "India Space Congress",
+"g": "Early discovery",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"medical-fair-india": {
+"n": "Medical Fair India",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"bioasia": {
+"n": "BioAsia",
+"u": "https://bioasia.in",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"global-bio-india": {
+"n": "Global Bio-India",
+"g": "Early discovery",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"startup-mahakumbh": {
+"n": "Startup Mahakumbh",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"huddle-global": {
+"n": "Huddle Global",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "nolink"
+},
+"bain": {
+"n": "Bain",
+"u": "https://www.bain.com/insights/",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"bcg": {
+"n": "BCG",
+"u": "https://www.bcg.com",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"mckinsey": {
+"n": "McKinsey",
+"u": "https://www.mckinsey.com",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"deloitte": {
+"n": "Deloitte",
+"u": "https://www.deloitte.com/in/en.html",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"ey": {
+"n": "EY",
+"u": "https://www.ey.com/en_in/insights",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"pwc": {
+"n": "PwC",
+"u": "https://www.pwc.in",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"kpmg": {
+"n": "KPMG",
+"u": "https://kpmg.com/in/en",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"ivca": {
+"n": "IVCA",
+"u": "https://ivca.in",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"cii": {
+"n": "CII",
+"u": "https://www.cii.in",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"ficci": {
+"n": "FICCI",
+"u": "https://ficci.in",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"invest-india": {
+"n": "Invest India",
+"u": "https://www.investindia.gov.in",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"ibef": {
+"n": "IBEF",
+"u": "https://www.ibef.org",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"fundup": {
+"n": "FundUp",
+"u": "https://fundup.ai",
+"g": "Databases and private inputs",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"tracxn-public-page": {
+"n": "Tracxn public page",
+"u": "https://tracxn.com",
+"g": "Databases and private inputs",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"tracxn-export": {
+"n": "Tracxn export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"venture-intelligence-export": {
+"n": "Venture Intelligence export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"pitchbook-export": {
+"n": "PitchBook export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"crunchbase-export": {
+"n": "Crunchbase export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"privatecircle-export": {
+"n": "PrivateCircle export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"tofler-export": {
+"n": "Tofler export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"dealroom-export": {
+"n": "Dealroom export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"thekredible-export": {
+"n": "TheKredible export",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "Yes",
+"p": 2,
+"a": "manual"
+},
+"founder-meetings": {
+"n": "Founder meetings",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "No",
+"p": 1,
+"a": "manual"
+},
+"referral-form": {
+"n": "Referral form",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "No",
+"p": 1,
+"a": "manual"
+},
+"added-in-claude": {
+"n": "Added in Claude",
+"g": "Databases and private inputs",
+"k": "manual",
+"l": "No",
+"p": 1,
+"a": "manual"
+},
+"financial-times": {
+"n": "Financial Times",
+"u": "https://www.ft.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Yes",
+"p": 2
+},
+"bloomberg": {
+"n": "Bloomberg",
+"u": "https://www.bloomberg.com",
+"g": "Business and financial media",
+"k": "ongoing",
+"l": "Yes",
+"p": 2
+},
+"venture-intelligence": {
+"n": "Venture Intelligence",
+"u": "https://ventureintelligence.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Partly",
+"p": 2,
+"note": "The company page is public. The deal database needs a subscription.",
+"a": "partly",
+"c": "2026-12-26"
+},
+"venture-intelligence-blog": {
+"n": "Venture Intelligence Blog",
+"u": "https://blog.ventureintelligence.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"tech-in-asia": {
+"n": "Tech in Asia",
+"u": "https://www.techinasia.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Partly",
+"p": 2
+},
+"crunchbase-news": {
+"n": "Crunchbase News",
+"u": "https://news.crunchbase.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "open",
+"c": "2026-12-26"
+},
+"private-equity-international": {
+"n": "Private Equity International",
+"u": "https://www.privateequityinternational.com",
+"g": "Startup, VC and PE news",
+"k": "ongoing",
+"l": "Yes",
+"p": 2,
+"note": "Headlines and summaries are public. Full articles need a subscription.",
+"a": "partly",
+"c": "2026-12-26"
+},
+"ministry-of-health-and-family-welfare": {
+"n": "Ministry of Health and Family Welfare",
+"u": "https://www.mohfw.gov.in",
+"g": "Government and grants",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"ministry-of-defence": {
+"n": "Ministry of Defence",
+"u": "https://mod.gov.in",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1
+},
+"isro-press-releases": {
+"n": "ISRO Press Releases",
+"u": "https://www.isro.gov.in/Press.html",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"india-semiconductor-mission-press-releases": {
+"n": "India Semiconductor Mission Press Releases",
+"u": "https://www.ism.gov.in/notifications/press-release",
+"g": "Government and grants",
+"s": [
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 1,
+"a": "open",
+"c": "2026-12-26"
+},
+"mission-startup-karnataka": {
+"n": "Mission Startup Karnataka",
+"u": "https://www.missionstartupkarnataka.org",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "open",
+"c": "2026-12-26"
+},
+"startup-gujarat": {
+"n": "Startup Gujarat",
+"u": "https://startup.gujarat.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "open",
+"c": "2026-12-26"
+},
+"startup-odisha": {
+"n": "Startup Odisha",
+"u": "https://startupodisha.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"startinup": {
+"n": "StartInUP",
+"u": "https://startinup.up.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"istart-rajasthan": {
+"n": "iStart Rajasthan",
+"u": "https://istart.rajasthan.gov.in",
+"g": "Government and grants",
+"k": "ongoing",
+"l": "No",
+"p": 2
+},
+"google-blog": {
+"n": "Google Blog",
+"u": "https://blog.google",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"google-research": {
+"n": "Google Research",
+"u": "https://research.google/blog/",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"google-deepmind": {
+"n": "Google DeepMind",
+"u": "https://deepmind.google/blog/",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"google-cloud": {
+"n": "Google Cloud",
+"u": "https://cloud.google.com/blog",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"microsoft-research": {
+"n": "Microsoft Research",
+"u": "https://www.microsoft.com/en-us/research/blog/",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"microsoft-azure": {
+"n": "Microsoft Azure",
+"u": "https://azure.microsoft.com/en-us/blog/",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"aws": {
+"n": "AWS",
+"u": "https://aws.amazon.com/blogs/aws/",
+"g": "Technology companies",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"amazon-science": {
+"n": "Amazon Science",
+"u": "https://www.amazon.science/blog",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"nvidia": {
+"n": "NVIDIA",
+"u": "https://nvidianews.nvidia.com/",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"nvidia-blog": {
+"n": "NVIDIA Blog",
+"u": "https://blogs.nvidia.com",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"meta-ai": {
+"n": "Meta AI",
+"u": "https://ai.meta.com/blog/",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"apple-machine-learning-research": {
+"n": "Apple Machine Learning Research",
+"u": "https://machinelearning.apple.com",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"openai": {
+"n": "OpenAI",
+"u": "https://openai.com/news/",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"anthropic": {
+"n": "Anthropic",
+"u": "https://www.anthropic.com/news",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"intel": {
+"n": "Intel",
+"u": "https://newsroom.intel.com",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"qualcomm": {
+"n": "Qualcomm",
+"u": "https://www.qualcomm.com/news/onq",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"ibm-research": {
+"n": "IBM Research",
+"u": "https://research.ibm.com/blog",
+"g": "Technology companies",
+"s": [
+"AI and Enterprise Technology",
+"DeepTech and Industrial"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"redseer": {
+"n": "Redseer",
+"u": "https://redseer.com",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"ey-pe-and-vc-monthly-roundup": {
+"n": "EY PE and VC Monthly Roundup",
+"u": "https://www.ey.com/en_in/industries/private-equity/pe-vc-monthly-roundup",
+"g": "Consulting and industry reports",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"a": "open",
+"c": "2026-12-26"
+},
+"bain-india-private-equity-report-2026": {
+"n": "Bain India Private Equity Report 2026",
+"u": "https://www.bain.com/insights/india-private-equity-report-2026/",
+"g": "Consulting and industry reports",
+"k": "report",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"bain-india-private-equity-report-2025": {
+"n": "Bain India Private Equity Report 2025",
+"u": "https://www.bain.com/insights/india-private-equity-report-2025/",
+"g": "Consulting and industry reports",
+"k": "report",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"bain-india-venture-capital-report-2025": {
+"n": "Bain India Venture Capital Report 2025",
+"u": "https://www.bain.com/insights/india-venture-capital-report-2025/",
+"g": "Consulting and industry reports",
+"k": "report",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"ey-private-equity-and-venture-capital-trendbook-2026": {
+"n": "EY Private Equity and Venture Capital Trendbook 2026",
+"u": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/private-equity/documents/ey-private-equity-and-venture-capital-trendbook-2026.pdf",
+"g": "Consulting and industry reports",
+"k": "report",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"j-p-morgan": {
+"n": "J.P. Morgan",
+"u": "https://www.jpmorgan.com/insights",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Public pages, summaries and authorised reports only."
+},
+"bernstein-research": {
+"n": "Bernstein Research",
+"u": "https://www.bernsteinresearch.com",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Yes",
+"p": 3,
+"note": "The public site describes the service. Research is for clients.",
+"a": "partly",
+"c": "2026-12-26"
+},
+"motilal-oswal": {
+"n": "Motilal Oswal",
+"u": "https://www.motilaloswal.com/Institutional-Equities",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Public pages, summaries and authorised reports only."
+},
+"morgan-stanley": {
+"n": "Morgan Stanley",
+"u": "https://www.morganstanley.com/insights",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Public pages, summaries and authorised reports only."
+},
+"goldman-sachs": {
+"n": "Goldman Sachs",
+"u": "https://www.goldmansachs.com/insights",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Public pages, summaries and authorised reports only."
+},
+"jefferies": {
+"n": "Jefferies",
+"u": "https://www.jefferies.com",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Public pages, summaries and authorised reports only."
+},
+"ubs": {
+"n": "UBS",
+"u": "https://www.ubs.com/global/en/investment-bank/insights-and-data/research-focus.html",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Selected insights are public. Full research is for clients.",
+"a": "partly",
+"c": "2026-12-26"
+},
+"kotak-institutional-equities": {
+"n": "Kotak Institutional Equities",
+"u": "https://kie.kotak.com/kinsite",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Yes",
+"p": 3,
+"note": "For institutional clients. Only public pages and authorised reports are used.",
+"a": "restricted",
+"c": "2026-12-26"
+},
+"icici-securities": {
+"n": "ICICI Securities",
+"u": "https://www.icicisecurities.com",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Yes",
+"p": 3,
+"note": "The research portal needs a client login.",
+"a": "restricted",
+"c": "2026-12-26"
+},
+"nuvama": {
+"n": "Nuvama",
+"u": "https://www.nuvama.com",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Public pages, summaries and authorised reports only."
+},
+"jm-financial": {
+"n": "JM Financial",
+"u": "https://www.jmfl.com",
+"g": "Banks and brokerage research",
+"k": "ongoing",
+"l": "Partly",
+"p": 3,
+"note": "Public pages, summaries and authorised reports only."
+},
+"general-atlantic": {
+"n": "General Atlantic",
+"u": "https://www.generalatlantic.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"warburg-pincus": {
+"n": "Warburg Pincus",
+"u": "https://warburgpincus.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"kkr": {
+"n": "KKR",
+"u": "https://media.kkr.com/",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"blackstone": {
+"n": "Blackstone",
+"u": "https://www.blackstone.com/news/press/",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"advent": {
+"n": "Advent",
+"u": "https://www.adventinternational.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"bain-capital": {
+"n": "Bain Capital",
+"u": "https://www.baincapital.com",
+"g": "VC and PE investors",
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"redcliffe-labs": {
+"n": "Redcliffe Labs",
+"u": "https://redcliffelabs.com/media",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"medgenome": {
+"n": "MedGenome",
+"u": "https://diagnostics.medgenome.com/press/",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "open",
+"c": "2026-12-26"
+},
+"metropolis-healthcare": {
+"n": "Metropolis Healthcare",
+"u": "https://www.metropolisindia.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"dr-lal-pathlabs": {
+"n": "Dr Lal PathLabs",
+"u": "https://www.lalpathlabs.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"thyrocare": {
+"n": "Thyrocare",
+"u": "https://investor.thyrocare.com",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3
+},
+"agilus-diagnostics": {
+"n": "Agilus Diagnostics",
+"g": "Healthcare and life sciences",
+"s": [
+"Healthcare and Life Sciences"
+],
+"k": "ongoing",
+"l": "No",
+"p": 3,
+"a": "nolink"
+},
+"accelerator-cohorts": {
+"n": "Accelerator cohorts",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"note": "Each programme publishes its own cohort page. Runs look for the current one.",
+"a": "nolink"
+},
+"research-spin-outs": {
+"n": "Research spin-outs",
+"g": "Early discovery",
+"k": "ongoing",
+"l": "No",
+"p": 2,
+"note": "Announced by each institute. Runs search the institutes above by name.",
+"a": "nolink"
+}
+}
+}

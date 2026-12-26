@@ -1,0 +1,1395 @@
+{
+ "schema": 1,
+ "store": "Database of the Deal Discovery Agent artifact. Paths are collection/id. Dates are YYYY-MM-DD; times are ISO 8601 in UTC.",
+ "collections": {
+  "companies": {
+   "writtenBy": "Agent. The page creates a record only when the investor adds a company or runs a quick scan",
+   "id": "DS-0001 from research, DM-... added by a person, DQ-... from a quick scan",
+   "fields": {
+    "name": {
+     "type": "string",
+     "description": "Company name"
+    },
+    "legal": {
+     "type": "string",
+     "description": "Legal entity"
+    },
+    "website": {
+     "type": "string",
+     "description": ""
+    },
+    "linkedin": {
+     "type": "string",
+     "description": ""
+    },
+    "hq": {
+     "type": "string",
+     "description": "Headquarters"
+    },
+    "country": {
+     "type": "string",
+     "description": ""
+    },
+    "sector": {
+     "type": "string",
+     "description": "One of settings.sectors"
+    },
+    "sector2": {
+     "type": "string",
+     "description": "Secondary sector"
+    },
+    "sub": {
+     "type": "string",
+     "description": "One of settings.subs"
+    },
+    "model": {
+     "type": "string",
+     "description": "Business model"
+    },
+    "desc": {
+     "type": "string",
+     "description": "One plain sentence"
+    },
+    "problem": {
+     "type": "string",
+     "description": "Customer problem"
+    },
+    "products": {
+     "type": "string",
+     "description": ""
+    },
+    "maturity": {
+     "type": "string",
+     "description": ""
+    },
+    "ip": {
+     "type": "string",
+     "description": "Intellectual property"
+    },
+    "diff": {
+     "type": "string",
+     "description": "Technical differentiation"
+    },
+    "founders": {
+     "type": "string",
+     "description": "Full names, separated by commas"
+    },
+    "founderBg": {
+     "type": "string",
+     "description": ""
+    },
+    "stage": {
+     "type": "string",
+     "description": "One of settings.stages"
+    },
+    "funding": {
+     "type": "string",
+     "description": "As stated by the source"
+    },
+    "lastRound": {
+     "type": "string",
+     "description": ""
+    },
+    "lastFundingDate": {
+     "type": "string",
+     "description": "Date"
+    },
+    "investors": {
+     "type": "string",
+     "description": "Separated by commas"
+    },
+    "raising": {
+     "type": "string",
+     "description": "Current fundraise"
+    },
+    "valuation": {
+     "type": "string",
+     "description": ""
+    },
+    "revenue": {
+     "type": "string",
+     "description": ""
+    },
+    "traction": {
+     "type": "string",
+     "description": ""
+    },
+    "customers": {
+     "type": "string",
+     "description": ""
+    },
+    "contracts": {
+     "type": "string",
+     "description": ""
+    },
+    "partnerships": {
+     "type": "string",
+     "description": ""
+    },
+    "regulatory": {
+     "type": "string",
+     "description": ""
+    },
+    "exports": {
+     "type": "string",
+     "description": ""
+    },
+    "market": {
+     "type": "string",
+     "description": ""
+    },
+    "competition": {
+     "type": "string",
+     "description": ""
+    },
+    "institutional": {
+     "type": "string",
+     "description": "Yes, No or Unknown"
+    },
+    "source": {
+     "type": "string",
+     "description": "First place it was found"
+    },
+    "sourceCat": {
+     "type": "string",
+     "description": ""
+    },
+    "discovered": {
+     "type": "string",
+     "description": "Date"
+    },
+    "researched": {
+     "type": "string",
+     "description": "Date"
+    },
+    "updated": {
+     "type": "string",
+     "description": "Date"
+    },
+    "thesis": {
+     "type": "string",
+     "description": "Agent's thesis"
+    },
+    "whyNow": {
+     "type": "string",
+     "description": ""
+    },
+    "risks": {
+     "type": "string",
+     "description": ""
+    },
+    "meet": {
+     "type": "string",
+     "description": "Reason to invest"
+    },
+    "critical": {
+     "type": "string",
+     "description": "Critical question"
+    },
+    "missing": {
+     "type": "string",
+     "description": ""
+    },
+    "next": {
+     "type": "string",
+     "description": "Suggested step"
+    },
+    "origin": {
+     "type": "string",
+     "description": "agent, user or quick"
+    },
+    "kind": {
+     "type": "string",
+     "description": "live or synthetic"
+    },
+    "pass": {
+     "type": "string",
+     "description": "Reason to pass"
+    },
+    "founded": {
+     "type": "number",
+     "description": ""
+    },
+    "fundingCr": {
+     "type": "number",
+     "description": "₹ crore"
+    },
+    "lastRoundCr": {
+     "type": "number",
+     "description": "₹ crore"
+    },
+    "tags": {
+     "type": "string[]",
+     "description": ""
+    },
+    "formerNames": {
+     "type": "string[]",
+     "description": ""
+    },
+    "questions": {
+     "type": "string[]",
+     "description": ""
+    },
+    "flags": {
+     "type": "object",
+     "description": "grant, patent, spinout, accelerator, commercial, referral"
+    },
+    "ratings": {
+     "type": "object",
+     "description": "B to G, 0 to 5 or null"
+    },
+    "reasons": {
+     "type": "object",
+     "description": "B to G"
+    },
+    "scores": {
+     "type": "object[]",
+     "description": "date, ver, score, coverage, low. One for each change"
+    },
+    "evidence": {
+     "type": "object[]",
+     "description": "cat, claim, title, pub, url, pdate, rdate, read, status, rel, conflict"
+    },
+    "events": {
+     "type": "object[]",
+     "description": "date, found, cat, text, url, material"
+    },
+    "history": {
+     "type": "object[]",
+     "description": "at, run, field, old, new"
+    },
+    "reconsider": {
+     "type": "object[]",
+     "description": "at, condition, finding, url"
+    },
+    "reassess": {
+     "type": "object",
+     "description": "at, why"
+    },
+    "possibleDuplicate": {
+     "type": "object",
+     "description": "id, why"
+    }
+   }
+  },
+  "reviews": {
+   "writtenBy": "The investor, on the page, or the agent when the investor states it in chat. Never by research",
+   "id": "Same as the company",
+   "fields": {
+    "decision": {
+     "type": "string",
+     "description": "Approve as Lead, Interested, Schedule Founder Meeting, Further Research Required, Watchlist, Revisit Later, Pass, Out of Mandate, Duplicate"
+    },
+    "decidedAt": {
+     "type": "string",
+     "description": "Time"
+    },
+    "decidedBy": {
+     "type": "string",
+     "description": "User id"
+    },
+    "byName": {
+     "type": "string",
+     "description": "Used for chat decisions"
+    },
+    "via": {
+     "type": "string",
+     "description": "workspace or chat"
+    },
+    "opinion": {
+     "type": "string",
+     "description": ""
+    },
+    "conviction": {
+     "type": "string",
+     "description": "Low, Medium, High"
+    },
+    "reasoning": {
+     "type": "string",
+     "description": ""
+    },
+    "concerns": {
+     "type": "string",
+     "description": ""
+    },
+    "thesis": {
+     "type": "string",
+     "description": ""
+    },
+    "observations": {
+     "type": "string",
+     "description": ""
+    },
+    "notes": {
+     "type": "string",
+     "description": ""
+    },
+    "relationship": {
+     "type": "string",
+     "description": ""
+    },
+    "intro": {
+     "type": "string",
+     "description": ""
+    },
+    "next": {
+     "type": "string",
+     "description": ""
+    },
+    "followUp": {
+     "type": "string",
+     "description": "Date"
+    },
+    "assignee": {
+     "type": "string",
+     "description": ""
+    },
+    "stage": {
+     "type": "string",
+     "description": "Pipeline stage"
+    },
+    "milestone": {
+     "type": "string",
+     "description": ""
+    },
+    "passText": {
+     "type": "string",
+     "description": ""
+    },
+    "updatedAt": {
+     "type": "string",
+     "description": "Time"
+    },
+    "rating": {
+     "type": "number",
+     "description": "1 to 10"
+    },
+    "scoreThen": {
+     "type": "number",
+     "description": ""
+    },
+    "followDone": {
+     "type": "boolean",
+     "description": ""
+    },
+    "passReasons": {
+     "type": "string[]",
+     "description": ""
+    },
+    "reconsider": {
+     "type": "string[]",
+     "description": "Conditions for another look"
+    },
+    "fix": {
+     "type": "object",
+     "description": "Corrections by field: v, was, at, by, how"
+    },
+    "log": {
+     "type": "object[]",
+     "description": "at, by, field, old, new, src. Last 250"
+    }
+   }
+  },
+  "meetings": {
+   "fields": {
+    "company": {
+     "type": "string",
+     "description": ""
+    },
+    "date": {
+     "type": "string",
+     "description": ""
+    },
+    "type": {
+     "type": "string",
+     "description": ""
+    },
+    "people": {
+     "type": "string",
+     "description": ""
+    },
+    "lead": {
+     "type": "string",
+     "description": ""
+    },
+    "summary": {
+     "type": "string",
+     "description": ""
+    },
+    "claims": {
+     "type": "string",
+     "description": ""
+    },
+    "observations": {
+     "type": "string",
+     "description": ""
+    },
+    "concerns": {
+     "type": "string",
+     "description": ""
+    },
+    "questions": {
+     "type": "string",
+     "description": ""
+    },
+    "next": {
+     "type": "string",
+     "description": ""
+    },
+    "followUp": {
+     "type": "string",
+     "description": ""
+    },
+    "link": {
+     "type": "string",
+     "description": ""
+    },
+    "sourceItem": {
+     "type": "string",
+     "description": ""
+    },
+    "by": {
+     "type": "string",
+     "description": ""
+    },
+    "at": {
+     "type": "string",
+     "description": ""
+    },
+    "done": {
+     "type": "boolean",
+     "description": ""
+    }
+   }
+  },
+  "requests": {
+   "fields": {
+    "type": {
+     "type": "string",
+     "description": "enrich or research"
+    },
+    "company": {
+     "type": "string",
+     "description": ""
+    },
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "text": {
+     "type": "string",
+     "description": ""
+    },
+    "status": {
+     "type": "string",
+     "description": "open or done"
+    },
+    "result": {
+     "type": "string",
+     "description": ""
+    },
+    "at": {
+     "type": "string",
+     "description": ""
+    },
+    "by": {
+     "type": "string",
+     "description": ""
+    }
+   }
+  },
+  "referrals": {
+   "fields": {
+    "company": {
+     "type": "string",
+     "description": ""
+    },
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "from": {
+     "type": "string",
+     "description": ""
+    },
+    "date": {
+     "type": "string",
+     "description": ""
+    },
+    "notes": {
+     "type": "string",
+     "description": ""
+    },
+    "status": {
+     "type": "string",
+     "description": ""
+    }
+   }
+  },
+  "runs": {
+   "fields": {
+    "date": {
+     "type": "string",
+     "description": ""
+    },
+    "type": {
+     "type": "string",
+     "description": ""
+    },
+    "finished": {
+     "type": "string",
+     "description": "Time"
+    },
+    "sectors": {
+     "type": "object[]",
+     "description": "sector, queries, limits, new, known"
+    },
+    "counts": {
+     "type": "object",
+     "description": "discovered, new, updated, unchanged, duplicates, possible, priority, watchlist, reconsider, corrections"
+    },
+    "changes": {
+     "type": "object[]",
+     "description": "id, name, kind, text"
+    },
+    "areas": {
+     "type": "object[]",
+     "description": "n, sec, planned, searches, sources, found, status"
+    },
+    "scope": {
+     "type": "string",
+     "description": "Coverage in plain words"
+    },
+    "saves": {
+     "type": "number",
+     "description": "How many times results were saved"
+    },
+    "parts": {
+     "type": "object[]",
+     "description": "One entry for each save: searches, new, updated"
+    },
+    "newIds": {
+     "type": "string[]",
+     "description": "New companies"
+    },
+    "updIds": {
+     "type": "string[]",
+     "description": "Updated companies"
+    },
+    "sameIds": {
+     "type": "string[]",
+     "description": "Known companies found again without a change"
+    },
+    "angles": {
+     "type": "object[]",
+     "description": "k and searches for each kind of search"
+    },
+    "calls": {
+     "type": "object",
+     "description": "searches and pages read"
+    },
+    "sourceLog": {
+     "type": "object[]",
+     "description": "id, n, result, pages, ids for each source"
+    }
+   }
+  },
+  "globals": {
+   "fields": {
+    "company": {
+     "type": "string",
+     "description": ""
+    },
+    "country": {
+     "type": "string",
+     "description": ""
+    },
+    "what": {
+     "type": "string",
+     "description": ""
+    },
+    "signal": {
+     "type": "string",
+     "description": ""
+    },
+    "url": {
+     "type": "string",
+     "description": ""
+    },
+    "gap": {
+     "type": "string",
+     "description": ""
+    },
+    "ids": {
+     "type": "string[]",
+     "description": "Company IDs"
+    }
+   }
+  },
+  "digests": {
+   "fields": {
+    "from": {
+     "type": "string",
+     "description": ""
+    },
+    "to": {
+     "type": "string",
+     "description": ""
+    },
+    "text": {
+     "type": "string",
+     "description": ""
+    }
+   }
+  },
+  "themes": {
+   "fields": {
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "why": {
+     "type": "string",
+     "description": ""
+    },
+    "sector": {
+     "type": "string",
+     "description": ""
+    },
+    "keywords": {
+     "type": "string",
+     "description": ""
+    },
+    "exclude": {
+     "type": "string",
+     "description": ""
+    },
+    "status": {
+     "type": "string",
+     "description": ""
+    },
+    "match": {
+     "type": "string",
+     "description": ""
+    },
+    "last": {
+     "type": "string",
+     "description": ""
+    },
+    "priority": {
+     "type": "number",
+     "description": ""
+    }
+   }
+  },
+  "sources": {
+   "fields": {
+    "cat": {
+     "type": "string",
+     "description": ""
+    },
+    "items": {
+     "type": "object[]",
+     "description": "name, url, sector, priority, sub, used"
+    }
+   }
+  },
+  "views": {
+   "fields": {
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "f": {
+     "type": "object",
+     "description": "Filters"
+    },
+    "sort": {
+     "type": "string",
+     "description": ""
+    },
+    "dir": {
+     "type": "number",
+     "description": ""
+    },
+    "cols": {
+     "type": "string[]",
+     "description": ""
+    }
+   }
+  },
+  "settings": {
+   "id": "main",
+   "fields": {
+    "see": {
+     "type": "object",
+     "description": "Default-Configuration.json"
+    },
+    "modes": {
+     "type": "object",
+     "description": "quick, general, deep: budget, days, depth and minimums that the investor changed"
+    },
+    "workspaceUrl": {
+     "type": "string",
+     "description": "Link of this workspace, saved at set-up. Background runs need it"
+    }
+   }
+  },
+  "data/users/<id>": {
+   "writtenBy": "The page, for one person only",
+   "fields": {
+    "at": {
+     "type": "string",
+     "description": "When that person last marked the overview as reviewed"
+    }
+   }
+  },
+  "links": {
+   "writtenBy": "The investor, on the page",
+   "id": "LK-...",
+   "fields": {
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "url": {
+     "type": "string",
+     "description": "Claude artifact link"
+    },
+    "kind": {
+     "type": "string",
+     "description": "Type of artifact"
+    },
+    "access": {
+     "type": "string",
+     "description": "read, write or both"
+    },
+    "when": {
+     "type": "string",
+     "description": "manual, run, weekly or monthly"
+    },
+    "scope": {
+     "type": "object",
+     "description": "types, sectors, companies, from, to"
+    },
+    "out": {
+     "type": "array",
+     "description": "Fields that may be offered for sending"
+    },
+    "map": {
+     "type": "object",
+     "description": "Deal Discovery Agent field to the other artifact's field"
+    },
+    "coll": {
+     "type": "string",
+     "description": "Collection to read"
+    },
+    "target": {
+     "type": "string",
+     "description": "Collection to write, incoming if empty"
+    },
+    "paused": {
+     "type": "boolean",
+     "description": ""
+    },
+    "off": {
+     "type": "boolean",
+     "description": "Disconnected"
+    }
+   }
+  },
+  "linkstatus": {
+   "writtenBy": "Agent, through deal_discovery_links.py, and the page for changes files",
+   "id": "Same as links",
+   "fields": {
+    "read": {
+     "type": "string",
+     "description": "ok, denied or untested"
+    },
+    "write": {
+     "type": "string",
+     "description": "ok, denied or untested"
+    },
+    "lastTry": {
+     "type": "string",
+     "description": "Time"
+    },
+    "lastSync": {
+     "type": "string",
+     "description": "Last success"
+    },
+    "method": {
+     "type": "string",
+     "description": "How it moved"
+    },
+    "error": {
+     "type": "string",
+     "description": "permission, missing, nodata, partial, failed or empty"
+    },
+    "sent": {
+     "type": "array",
+     "description": "Revisions already sent"
+    },
+    "in": {
+     "type": "number",
+     "description": ""
+    },
+    "out": {
+     "type": "number",
+     "description": ""
+    }
+   }
+  },
+  "incoming": {
+   "writtenBy": "Agent and the page. Waits for the investor",
+   "id": "IN-link-record-revision",
+   "fields": {
+    "facts": {
+     "type": "object",
+     "description": "Company facts as received"
+    },
+    "events": {
+     "type": "array",
+     "description": ""
+    },
+    "evidence": {
+     "type": "array",
+     "description": ""
+    },
+    "use": {
+     "type": "string",
+     "description": "prospect, clue or market"
+    },
+    "status": {
+     "type": "string",
+     "description": "new, applied or skipped"
+    },
+    "origin": {
+     "type": "string",
+     "description": "Artifact that first made the record"
+    }
+   }
+  },
+  "outgoing": {
+   "writtenBy": "The investor approves on the page. The agent marks it sent",
+   "id": "OUT-...",
+   "fields": {
+    "link": {
+     "type": "string",
+     "description": ""
+    },
+    "fields": {
+     "type": "array",
+     "description": ""
+    },
+    "records": {
+     "type": "array",
+     "description": "Exact content approved"
+    },
+    "status": {
+     "type": "string",
+     "description": "approved, sent, failed or cancelled"
+    }
+   }
+  },
+  "synclog": {
+   "writtenBy": "Agent and page. Never changed",
+   "id": "SY-...",
+   "fields": {
+    "link": {
+     "type": "string",
+     "description": ""
+    },
+    "at": {
+     "type": "string",
+     "description": ""
+    },
+    "act": {
+     "type": "string",
+     "description": ""
+    },
+    "note": {
+     "type": "string",
+     "description": ""
+    }
+   }
+  },
+  "jobs": {
+   "writtenBy": "The page asks; the session that runs it claims and closes it",
+   "id": "RUN-<time>-<random> for a run started by hand, RUN-<schedule>-<planned UTC time> for a schedule, JOB-... for other work",
+   "fields": {
+    "type": {
+     "type": "string",
+     "description": "full, connection or drive-check"
+    },
+    "status": {
+     "type": "string",
+     "description": "pending, needs (awaiting authorisation), queued, running, waiting (for the next batch), done, partial, failed, cancelled"
+    },
+    "spec": {
+     "type": "object",
+     "description": "mode (all, more, only), areas (u:<area> or t:<theme id>), run (quick, general, deep), budget, spin"
+    },
+    "plan": {
+     "type": "object",
+     "description": "units with k, n, sec, sel, pct, q; sectors; budget; need"
+    },
+    "schedule": {
+     "type": "string",
+     "description": "Schedule ID"
+    },
+    "occurrence": {
+     "type": "string",
+     "description": "Planned time"
+    },
+    "xlsx": {
+     "type": "boolean",
+     "description": "Make a workbook"
+    },
+    "drive": {
+     "type": "string",
+     "description": "Folder link"
+    },
+    "task": {
+     "type": "string",
+     "description": "Task number in Claude's scheduler"
+    },
+    "at": {
+     "type": "string",
+     "description": "Time"
+    },
+    "startedAt": {
+     "type": "string",
+     "description": "Time"
+    },
+    "finishedAt": {
+     "type": "string",
+     "description": "Time"
+    },
+    "run": {
+     "type": "string",
+     "description": "Run ID"
+    },
+    "counts": {
+     "type": "object",
+     "description": "As in runs"
+    },
+    "export": {
+     "type": "object",
+     "description": "status, name, link, folder, reason, at"
+    },
+    "error": {
+     "type": "string",
+     "description": "In plain words"
+    },
+    "sim": {
+     "type": "boolean",
+     "description": "Simulated in the demo"
+    },
+    "cfg": {
+     "type": "object",
+     "description": "Settings fixed at the start: run (quick, general, deep), name, budget, lookback, depth, minSrc, minSub, maxBatches, auto and the rest of Default-Configuration.json under modes"
+    },
+    "sources": {
+     "type": "object",
+     "description": "check, areas and more: sources planned for the run; eligible: how many are open to it"
+    },
+    "batches": {
+     "type": "number",
+     "description": "Sessions that have worked on the run"
+    },
+    "beat": {
+     "type": "string",
+     "description": "Time of the last sign of work"
+    },
+    "left": {
+     "type": "object",
+     "description": "searches, areas and sources still to do, as numbers"
+    },
+    "coverage": {
+     "type": "object",
+     "description": "Coverage at the last save"
+    },
+    "where": {
+     "type": "string",
+     "description": "cloud or page"
+    },
+    "firedAt": {
+     "type": "string",
+     "description": "Time at which the session was asked to start"
+    },
+    "note": {
+     "type": "string",
+     "description": "Why a run went on elsewhere, in plain words"
+    },
+    "how": {
+     "type": "string",
+     "description": "now or soon: started at once, or by a one-time task a minute later"
+    }
+   }
+  },
+  "schedules": {
+   "writtenBy": "The page",
+   "fields": {
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "start": {
+     "type": "string",
+     "description": "First date"
+    },
+    "time": {
+     "type": "string",
+     "description": "HH:MM in tz"
+    },
+    "tz": {
+     "type": "string",
+     "description": "IANA time zone"
+    },
+    "n": {
+     "type": "number",
+     "description": "Whole number"
+    },
+    "unit": {
+     "type": "string",
+     "description": "hours, days, weeks or months"
+    },
+    "days": {
+     "type": "number[]",
+     "description": "1 Monday to 7 Sunday"
+    },
+    "end": {
+     "type": "string",
+     "description": "Last date or empty"
+    },
+    "scope": {
+     "type": "object",
+     "description": "As spec in jobs"
+    },
+    "follow": {
+     "type": "string",
+     "description": "mandate or saved"
+    },
+    "saved": {
+     "type": "object",
+     "description": "Sectors, areas, mandate and stages when follow is saved"
+    },
+    "xlsx": {
+     "type": "boolean",
+     "description": ""
+    },
+    "drive": {
+     "type": "string",
+     "description": ""
+    },
+    "state": {
+     "type": "string",
+     "description": "needs, active, paused, unsupported, error, simulated, ended"
+    },
+    "err": {
+     "type": "string",
+     "description": ""
+    },
+    "task": {
+     "type": "object",
+     "description": "id, cron, next, last, at, checked"
+    },
+    "gone": {
+     "type": "boolean",
+     "description": "Deleted"
+    }
+   }
+  },
+  "mandates": {
+   "writtenBy": "The page",
+   "id": "M-001 and up",
+   "fields": {
+    "n": {
+     "type": "number",
+     "description": "Version"
+    },
+    "at": {
+     "type": "string",
+     "description": "Time"
+    },
+    "by": {
+     "type": "string",
+     "description": "User id"
+    },
+    "why": {
+     "type": "string",
+     "description": "What changed"
+    },
+    "mandate": {
+     "type": "object",
+     "description": "And the other settings that belong to the mandate"
+    }
+   }
+  },
+  "audit": {
+   "writtenBy": "The page",
+   "fields": {
+    "at": {
+     "type": "string",
+     "description": "Time, UTC"
+    },
+    "tz": {
+     "type": "string",
+     "description": "Time zone of the person"
+    },
+    "by": {
+     "type": "string",
+     "description": "User id"
+    },
+    "ws": {
+     "type": "string",
+     "description": "live or demo"
+    },
+    "act": {
+     "type": "string",
+     "description": "Action"
+    },
+    "co": {
+     "type": "string",
+     "description": "Company ID"
+    },
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "rec": {
+     "type": "string",
+     "description": "Record path"
+    },
+    "ch": {
+     "type": "object[]",
+     "description": "f, o, n. Private text: p and lengths only"
+    },
+    "why": {
+     "type": "string",
+     "description": "Reason"
+    },
+    "src": {
+     "type": "string",
+     "description": ""
+    },
+    "out": {
+     "type": "string",
+     "description": "Saved or Failed"
+    }
+   }
+  },
+  "compares": {
+   "writtenBy": "The page",
+   "fields": {
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "ids": {
+     "type": "string[]",
+     "description": "Company or lookup IDs"
+    },
+    "end": {
+     "type": "object",
+     "description": "Conclusion"
+    }
+   }
+  },
+  "lookups": {
+   "writtenBy": "The page. Outside companies, kept apart from companies",
+   "fields": {
+    "name": {
+     "type": "string",
+     "description": ""
+    },
+    "q": {
+     "type": "string",
+     "description": "What was typed"
+    },
+    "co": {
+     "type": "object",
+     "description": "As a company"
+    },
+    "at": {
+     "type": "string",
+     "description": "Time"
+    }
+   }
+  },
+  "queries": {
+   "writtenBy": "The page",
+   "fields": {
+    "q": {
+     "type": "string",
+     "description": "Question"
+    },
+    "mode": {
+     "type": "string",
+     "description": "ws or web"
+    },
+    "dir": {
+     "type": "string",
+     "description": "any, out or in"
+    },
+    "answer": {
+     "type": "string",
+     "description": ""
+    },
+    "ids": {
+     "type": "string[]",
+     "description": ""
+    },
+    "rows": {
+     "type": "object[]",
+     "description": "Companies found on the web"
+    },
+    "sources": {
+     "type": "object[]",
+     "description": ""
+    },
+    "at": {
+     "type": "string",
+     "description": "Time"
+    }
+   }
+  },
+  "registry": {
+   "writtenBy": "The page, for the investor's sources. The page and the helper write defaults and status",
+   "id": "defaults, status, S-... for an added source, or the ID of a built-in source that was changed",
+   "fields": {
+    "version": {
+     "type": "number",
+     "description": "defaults: version of the built-in list"
+    },
+    "items": {
+     "type": "object",
+     "description": "defaults: the built-in sources by ID. status: last attempt (try), last success (ok), result (res), access (a), note, companies found (ids) by source ID"
+    },
+    "n": {
+     "type": "string",
+     "description": "Name"
+    },
+    "u": {
+     "type": "string",
+     "description": "Address, without tracking"
+    },
+    "g": {
+     "type": "string",
+     "description": "Category"
+    },
+    "s": {
+     "type": "array",
+     "description": "Sectors. Empty means all sectors"
+    },
+    "tags": {
+     "type": "array",
+     "description": "The investor's own labels"
+    },
+    "k": {
+     "type": "string",
+     "description": "ongoing, report (read once) or manual"
+    },
+    "l": {
+     "type": "string",
+     "description": "Subscription: No, Partly or Yes"
+    },
+    "on": {
+     "type": "boolean",
+     "description": "Runs use it"
+    },
+    "user": {
+     "type": "boolean",
+     "description": "Added by the investor"
+    },
+    "gone": {
+     "type": "boolean",
+     "description": "Removed. Citations stay"
+    },
+    "at": {
+     "type": "string",
+     "description": ""
+    },
+    "by": {
+     "type": "string",
+     "description": "Account ID of who added it"
+    }
+   }
+  },
+  "conclusions": {
+   "writtenBy": "The page. One new record for each saved version. Never changed afterwards",
+   "id": "CN-...",
+   "fields": {
+    "cmp": {
+     "type": "string",
+     "description": "ID in compares"
+    },
+    "kind": {
+     "type": "string",
+     "description": "ai, mine or final"
+    },
+    "at": {
+     "type": "string",
+     "description": "Time saved"
+    },
+    "by": {
+     "type": "string",
+     "description": "Reviewer"
+    },
+    "ids": {
+     "type": "array",
+     "description": "Companies compared"
+    },
+    "snap": {
+     "type": "array",
+     "description": "Score, coverage and a fingerprint of the facts of each company at that time"
+    },
+    "pick": {
+     "type": "string",
+     "description": "ai: next meeting"
+    },
+    "why": {
+     "type": "string",
+     "description": "ai: decisive evidence"
+    },
+    "unsure": {
+     "type": "string",
+     "description": "ai: unknowns"
+    },
+    "change": {
+     "type": "string",
+     "description": "ai: what could change it"
+    },
+    "cites": {
+     "type": "array",
+     "description": "ai: claim, publisher and link"
+    },
+    "text": {
+     "type": "string",
+     "description": "mine: the investor's assessment. Private"
+    },
+    "agree": {
+     "type": "string",
+     "description": "final"
+    },
+    "differ": {
+     "type": "string",
+     "description": "final: open disagreement"
+    },
+    "next": {
+     "type": "string",
+     "description": "final: company for the next step"
+    },
+    "evidence": {
+     "type": "string",
+     "description": "final: what could change it"
+    },
+    "based": {
+     "type": "object",
+     "description": "final: IDs of the ai and mine versions it combined"
+    }
+   }
+  }
+ }
+}

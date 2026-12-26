@@ -1,0 +1,132 @@
+{
+ "companies": [
+  {
+   "name": "Kelvara Robotics",
+   "kind": "synthetic",
+   "hq": "Coimbatore",
+   "country": "India",
+   "founded": 2025,
+   "sector": "DeepTech and Industrial",
+   "sub": "Robotics and automation",
+   "desc": "Fictional. A robot arm for small foundries.",
+   "founders": "Dev Narayan",
+   "stage": "Pre-seed",
+   "source": "Invented for the demo",
+   "sourceCat": "Research institution or incubator",
+   "evidence": [
+    {
+     "cat": "Company",
+     "claim": "Joined a university incubator",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/kelvara",
+     "pdate": "2026-12-28",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "conflict": ""
+    }
+   ],
+   "events": []
+  },
+  {
+   "name": "LMR Photonics Pvt Ltd",
+   "legal": "Lumora Photonics Private Limited",
+   "sector": "DeepTech and Industrial",
+   "kind": "synthetic",
+   "evidence": [
+    {
+     "cat": "Funding",
+     "claim": "Lumora raised ₹9 crore, a second report",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/lumora-second-report",
+     "pdate": "2026-07-02",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "conflict": ""
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-07-02",
+     "cat": "Funding",
+     "type": "equity",
+     "round": "Seed",
+     "amount": 9,
+     "currency": "INR cr",
+     "cr": 9,
+     "text": "Lumora Photonics raises ₹9 crore",
+     "url": "https://example.com/lumora-second-report"
+    }
+   ]
+  },
+  {
+   "name": "Lumora Photonics",
+   "website": "https://lumora.example",
+   "sector": "DeepTech and Industrial",
+   "kind": "synthetic",
+   "hq": "Bengaluru",
+   "evidence": [
+    {
+     "cat": "Company",
+     "claim": "Registered office is in Bengaluru, not Pune",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/lumora-registry",
+     "pdate": "2026-12-29",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "conflict": ""
+    },
+    {
+     "cat": "Customer",
+     "claim": "First paid order from a data centre operator",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/lumora-order",
+     "pdate": "2026-12-30",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "conflict": ""
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "cat": "Commercial",
+     "text": "First paid order from a data centre operator",
+     "url": "https://example.com/lumora-order"
+    }
+   ],
+   "conditionsMet": [
+    {
+     "condition": "Signs a paying customer",
+     "words": [
+      "customer",
+      "order",
+      "paying"
+     ],
+     "finding": "First paid order from a data centre operator",
+     "url": "https://example.com/lumora-order"
+    }
+   ]
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "DeepTech and Industrial",
+   "searches": 1,
+   "themes": [
+    "Second batch"
+   ]
+  }
+ ]
+}

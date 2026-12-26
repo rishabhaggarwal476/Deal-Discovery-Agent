@@ -1,0 +1,2547 @@
+{
+ "settings": {
+  "schema": 1,
+  "fund": "",
+  "mandate": {
+   "geography": "India",
+   "chequeMin": "",
+   "chequeMax": "",
+   "ownership": "",
+   "exclude": "Consumer-first AI; Consumer apps; entertainment; consulting without a product; thin wrappers around another firm's AI model",
+   "prefer": "Founders with deep domain skill, owned technology, products that can sell worldwide",
+   "currency": "₹ crore"
+  },
+  "sectors": [
+   {
+    "name": "Healthcare and Life Sciences",
+    "short": "Healthcare",
+    "share": 45,
+    "fit": 5
+   },
+   {
+    "name": "AI and Enterprise Technology",
+    "short": "Enterprise AI",
+    "share": 25,
+    "fit": 5
+   },
+   {
+    "name": "DeepTech and Industrial",
+    "short": "DeepTech",
+    "share": 30,
+    "fit": 5
+   }
+  ],
+  "subs": {
+   "Healthcare and Life Sciences": [
+    "Medical devices and MedTech",
+    "Biotechnology and life sciences",
+    "Healthcare enterprise technology"
+   ],
+   "AI and Enterprise Technology": [
+    "Enterprise AI and workflow automation",
+    "Vertical AI",
+    "AI infrastructure",
+    "Physical and DeepTech AI"
+   ],
+   "DeepTech and Industrial": [
+    "Robotics and automation",
+    "Robotics components",
+    "Semiconductors",
+    "Photonics and optical technology",
+    "Civil nuclear and advanced energy",
+    "Space technology",
+    "Aerospace, defence and maritime",
+    "Advanced manufacturing",
+    "Advanced materials and critical minerals",
+    "Energy and climate technology",
+    "Quantum and emerging technology"
+   ]
+  },
+  "stages": {
+   "Pre-seed": true,
+   "Seed": true,
+   "Pre-Series A": true,
+   "Series A": true,
+   "Bootstrapped": true,
+   "Grant-funded": true,
+   "Research spin-out": true,
+   "Series B": false,
+   "Growth": false
+  },
+  "weights": [
+   {
+    "ver": "1.0",
+    "from": "",
+    "w": [
+     15,
+     20,
+     20,
+     15,
+     15,
+     10,
+     5
+    ]
+   }
+  ],
+  "activeWeights": "1.0",
+  "thresholds": {
+   "priority": 85,
+   "conversation": 75,
+   "research": 65,
+   "monitor": 50,
+   "topCoverage": 0.7,
+   "anyCoverage": 0.4
+  },
+  "evidenceWeights": {
+   "Verified": 1,
+   "Single source": 0.7,
+   "Company-reported": 0.5,
+   "Internal observation": 0.4,
+   "Conflicting": 0.35,
+   "Assumption": 0.2,
+   "AI analysis": 0
+  },
+  "reliability": {
+   "High": 1,
+   "Medium": 0.9,
+   "Low": 0.75
+  },
+  "extractWeight": 0.8,
+  "maxPerCycle": 30,
+  "windows": "30, 90, 180",
+  "inrPerUsd": 92.5,
+  "team": [],
+  "workspaceUrl": "",
+  "notion": "",
+  "drive": "",
+  "sheet": "",
+  "runBudget": 40,
+  "runScope": null,
+  "xlsxAfter": false,
+  "mandateVersion": 1
+ },
+ "themes": [
+  {
+   "id": "surgical-robotics",
+   "name": "Surgical robotics",
+   "why": "Smaller hospitals need lower-cost systems",
+   "priority": 1,
+   "sector": "Healthcare and Life Sciences",
+   "keywords": "surgical robot; robotic surgery; surgical navigation; endoscopic robot",
+   "exclude": "Distributors of imported systems",
+   "status": "Active",
+   "match": "surgical robot",
+   "last": ""
+  },
+  {
+   "id": "point-of-care-diagnostics",
+   "name": "Point-of-care diagnostics",
+   "why": "Testing is moving from laboratories to clinics",
+   "priority": 1,
+   "sector": "Healthcare and Life Sciences",
+   "keywords": "point-of-care; handheld diagnostic; rapid test; clinic screening",
+   "exclude": "Laboratory service chains",
+   "status": "Active",
+   "match": "diagnos",
+   "last": ""
+  },
+  {
+   "id": "ai-enabled-drug-discovery",
+   "name": "AI-enabled drug discovery",
+   "why": "Indian science teams can build platforms for global partners",
+   "priority": 2,
+   "sector": "Healthcare and Life Sciences",
+   "keywords": "drug discovery AI; protein design; peptide discovery",
+   "exclude": "Contract research without own platform",
+   "status": "Active",
+   "match": "discovery",
+   "last": ""
+  },
+  {
+   "id": "enterprise-ai-for-finance",
+   "name": "Enterprise AI for finance",
+   "why": "Large, rule-heavy workflows with measurable savings",
+   "priority": 1,
+   "sector": "AI and Enterprise Technology",
+   "keywords": "accounts payable AI; finance agents; BFSI AI; reconciliation automation",
+   "exclude": "Consumer finance apps",
+   "status": "Active",
+   "match": "BFSI",
+   "last": ""
+  },
+  {
+   "id": "ai-governance-and-assurance",
+   "name": "AI governance and assurance",
+   "why": "Companies need control before wide use of AI agents",
+   "priority": 2,
+   "sector": "AI and Enterprise Technology",
+   "keywords": "AI governance; agent testing; AI security; model evaluation",
+   "exclude": "",
+   "status": "Active",
+   "match": "AI governance",
+   "last": ""
+  },
+  {
+   "id": "indian-alternatives-to-us-enterprise-ai",
+   "name": "Indian alternatives to US enterprise AI",
+   "why": "Proven global categories with an Indian cost or data advantage",
+   "priority": 2,
+   "sector": "AI and Enterprise Technology",
+   "keywords": "India AI agent startup; vertical AI India",
+   "exclude": "Copies without product difference",
+   "status": "Active",
+   "match": "agents",
+   "last": ""
+  },
+  {
+   "id": "semiconductor-components",
+   "name": "Semiconductor components",
+   "why": "Policy support and local design talent",
+   "priority": 1,
+   "sector": "DeepTech and Industrial",
+   "keywords": "fabless; analog chip; power semiconductor; SiC; tape-out; design win",
+   "exclude": "Trading companies",
+   "status": "Active",
+   "match": "chip",
+   "last": ""
+  },
+  {
+   "id": "robotics-components",
+   "name": "Robotics components",
+   "why": "Each robot needs many precise parts, mostly imported",
+   "priority": 1,
+   "sector": "DeepTech and Industrial",
+   "keywords": "actuator; servo; harmonic drive; encoder; gripper; tactile sensor",
+   "exclude": "Importers",
+   "status": "Active",
+   "match": "motor",
+   "last": ""
+  },
+  {
+   "id": "silicon-photonics",
+   "name": "Silicon photonics",
+   "why": "AI computing needs faster optical links",
+   "priority": 2,
+   "sector": "DeepTech and Industrial",
+   "keywords": "silicon photonics; optical interconnect; photonic chip; LiDAR",
+   "exclude": "",
+   "status": "Active",
+   "match": "optical",
+   "last": ""
+  },
+  {
+   "id": "civil-nuclear-supply-chains",
+   "name": "Civil nuclear supply chains",
+   "why": "New rules allow private firms into specified activities",
+   "priority": 2,
+   "sector": "DeepTech and Industrial",
+   "keywords": "nuclear instrumentation; small modular reactor; radiation detection; fusion",
+   "exclude": "Any non-civil use",
+   "status": "Active",
+   "match": "reactor",
+   "last": ""
+  },
+  {
+   "id": "space-components",
+   "name": "Space components",
+   "why": "Satellite makers want local, qualified parts",
+   "priority": 2,
+   "sector": "DeepTech and Industrial",
+   "keywords": "satellite component; optical terminal; space motor; ground station",
+   "exclude": "",
+   "status": "Active",
+   "match": "satellite",
+   "last": ""
+  },
+  {
+   "id": "precision-manufacturing",
+   "name": "Precision manufacturing",
+   "why": "Global buyers are adding suppliers outside China",
+   "priority": 1,
+   "sector": "DeepTech and Industrial",
+   "keywords": "precision components; CNC automation; metrology; machine vision",
+   "exclude": "Job shops without own process",
+   "status": "Active",
+   "match": "precision",
+   "last": ""
+  },
+  {
+   "id": "critical-minerals-and-recycling",
+   "name": "Critical minerals and recycling",
+   "why": "Supply security and new recovery rules",
+   "priority": 3,
+   "sector": "DeepTech and Industrial",
+   "keywords": "battery recycling; critical mineral recovery; magnet recycling",
+   "exclude": "Scrap traders",
+   "status": "Inactive",
+   "match": "recycl",
+   "last": ""
+  }
+ ],
+ "sources": [
+  {
+   "id": "startup-and-business-news",
+   "cat": "Startup and business news",
+   "items": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Indian Startup News",
+     "url": "https://indianstartupnews.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "StartupTalky",
+     "url": "https://startuptalky.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Launchbase",
+     "url": "https://launchbase.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "StartupFeed",
+     "url": "https://startupfeed.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BW Disrupt",
+     "url": "https://www.bwdisrupt.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "FinSMEs",
+     "url": "https://www.finsmes.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "TICE News",
+     "url": "https://www.tice.news",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "ETtech",
+     "url": "https://economictimes.indiatimes.com/tech",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Financial Express",
+     "url": "https://www.financialexpress.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "The Business Times",
+     "url": "https://www.businesstimes.com.sg",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Moneycontrol",
+     "url": "https://www.moneycontrol.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Forbes India",
+     "url": "https://www.forbesindia.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Entrepreneur India",
+     "url": "https://www.entrepreneur.com/en-in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "CNBC-TV18",
+     "url": "https://www.cnbctv18.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Fortune India",
+     "url": "https://www.fortuneindia.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Medianama",
+     "url": "https://www.medianama.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Pulse 2.0",
+     "url": "https://pulse2.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "The Ken",
+     "url": "https://the-ken.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "The Morning Context",
+     "url": "https://themorningcontext.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "VCCircle",
+     "url": "https://www.vccircle.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "DealStreetAsia",
+     "url": "https://www.dealstreetasia.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "healthcare-intelligence",
+   "cat": "Healthcare intelligence",
+   "items": [
+    {
+     "name": "BioSpectrum India",
+     "url": "https://www.biospectrumindia.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ETHealthworld",
+     "url": "https://health.economictimes.indiatimes.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Express Healthcare",
+     "url": "https://www.expresshealthcare.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Express Pharma",
+     "url": "https://www.expresspharma.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "eHealth Magazine",
+     "url": "https://ehealth.eletsonline.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Medical Dialogues",
+     "url": "https://medicaldialogues.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Pharmabiz",
+     "url": "https://www.pharmabiz.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Healthcare Radius",
+     "url": "https://www.healthcareradius.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "MedTech Dive",
+     "url": "https://www.medtechdive.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Fierce Biotech",
+     "url": "https://www.fiercebiotech.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Fierce Pharma",
+     "url": "https://www.fiercepharma.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "STAT News",
+     "url": "https://www.statnews.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "BioWorld",
+     "url": "https://www.bioworld.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "PharmaTimes",
+     "url": "https://pharmatimes.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Apollo Hospitals",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Narayana Health",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Manipal Hospitals",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Fortis Healthcare",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Max Healthcare",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AIIMS",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CMC Vellore",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Tata Memorial Centre",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "ai-and-enterprise-publication",
+   "cat": "AI and enterprise publication",
+   "items": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AIM Research",
+     "url": "https://aimresearch.co",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NASSCOM",
+     "url": "https://nasscom.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "SaaSBoomi",
+     "url": "https://saasboomi.org",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "The Product Folks",
+     "url": "https://www.theproductfolks.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "ET CIO",
+     "url": "https://cio.economictimes.indiatimes.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "MIT Technology Review",
+     "url": "https://www.technologyreview.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Hugging Face company pages",
+     "url": "https://huggingface.co",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "GitHub organisation pages",
+     "url": "https://github.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "deeptech-and-industrial-publication",
+   "cat": "DeepTech and industrial publication",
+   "items": [
+    {
+     "name": "The Deep Tech",
+     "url": "https://thedeeptech.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Electronics For You",
+     "url": "https://www.electronicsforu.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ElectronicsB2B",
+     "url": "https://www.electronicsb2b.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "EE Times",
+     "url": "https://www.eetimes.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Semiconductor Engineering",
+     "url": "https://semiengineering.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "The Robot Report",
+     "url": "https://www.therobotreport.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "SpaceNews",
+     "url": "https://spacenews.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Semiconductor Today",
+     "url": "https://www.semiconductor-today.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Robotics Business Review",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Robotics 24/7",
+     "url": "https://www.robotics247.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Automation World",
+     "url": "https://www.automationworld.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Photonics Media",
+     "url": "https://www.photonics.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Optics.org",
+     "url": "https://optics.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Manufacturing Today India",
+     "url": "https://www.manufacturingtodayindia.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Evertiq",
+     "url": "https://evertiq.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ESG Today",
+     "url": "https://www.esgtoday.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Newzino",
+     "url": "https://newzino.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "government-or-grant",
+   "cat": "Government or grant",
+   "items": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Startup India",
+     "url": "https://www.startupindia.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Technology Development Board",
+     "url": "https://tdb.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Atal Innovation Mission",
+     "url": "https://aim.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "DPIIT",
+     "url": "https://dpiit.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Department of Science and Technology",
+     "url": "https://dst.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BIRAC",
+     "url": "https://birac.nic.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Department of Biotechnology",
+     "url": "https://dbtindia.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ICMR",
+     "url": "https://www.icmr.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "National Health Mission innovation",
+     "url": "https://nhm.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Google.org",
+     "url": "https://www.google.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IndiaAI Mission",
+     "url": "https://indiaai.gov.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "MeitY",
+     "url": "https://www.meity.gov.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "MeitY Startup Hub",
+     "url": "https://msh.meity.gov.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "India Semiconductor Mission",
+     "url": "https://ism.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Design Linked Incentive scheme",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Chips to Startup programme",
+     "url": "https://c2s.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "iDEX",
+     "url": "https://idex.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Defence India Startup Challenge",
+     "url": "https://idex.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "DRDO commercialisation",
+     "url": "https://www.drdo.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IN-SPACe",
+     "url": "https://www.inspace.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ISRO commercialisation",
+     "url": "https://www.isro.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "National Quantum Mission",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Technology Innovation Hubs",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Department of Atomic Energy",
+     "url": "https://dae.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Karnataka ELEVATE",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Kerala Startup Mission",
+     "url": "https://startupmission.kerala.gov.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "T-Hub",
+     "url": "https://t-hub.co",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "StartupTN",
+     "url": "https://startuptn.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Maharashtra State Innovation Society",
+     "url": "https://msins.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Other state startup missions",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "research-institution-or-incubator",
+   "cat": "Research institution or incubator",
+   "items": [
+    {
+     "name": "Indian Institute of Science",
+     "url": "https://iisc.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Madras Incubation Cell",
+     "url": "https://incubation.iitm.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Madras Research Park",
+     "url": "https://respark.iitm.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Bombay SINE",
+     "url": "https://sineiitb.org",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Delhi FITT",
+     "url": "https://fitt-iitd.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Kanpur SIIC",
+     "url": "https://siicincubator.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIIT Hyderabad",
+     "url": "https://cie.iiit.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Hyderabad",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Kharagpur",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Roorkee",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Guwahati",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BITS Pilani incubators",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "University technology transfer offices",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CSIR laboratories",
+     "url": "https://www.csir.res.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "C-CAMP",
+     "url": "https://www.ccamp.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Venture Center Pune",
+     "url": "https://www.venturecenter.co.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IKP Knowledge Park",
+     "url": "https://www.ikpknowledgepark.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AIC-CCMB",
+     "url": "https://aic.ccmb.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NIPER institutions",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NCBS",
+     "url": "https://www.ncbs.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "inStem",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "JNCASR",
+     "url": "https://www.jncasr.ac.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "THSTI",
+     "url": "https://thsti.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "HTIC MedTech Incubator",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AMTZ MediValley",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Institute for Plasma Research",
+     "url": "https://www.ipr.res.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "accelerator-programme",
+   "cat": "Accelerator programme",
+   "items": [
+    {
+     "name": "Y Combinator",
+     "url": "https://www.ycombinator.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Antler",
+     "url": "https://www.antler.co",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Entrepreneur First",
+     "url": "https://www.joinef.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Accel Atoms",
+     "url": "https://atoms.accel.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Peak XV Surge",
+     "url": "https://www.surgeahead.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Techstars",
+     "url": "https://www.techstars.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Google for Startups",
+     "url": "https://startup.google.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Microsoft for Startups",
+     "url": "https://www.microsoft.com/startups",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AWS accelerator programmes",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NVIDIA Inception",
+     "url": "https://www.nvidia.com/startups",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Axilor",
+     "url": "https://axilor.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "MedTech Innovator",
+     "url": "https://medtechinnovator.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Villgro",
+     "url": "https://villgro.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Social Alpha",
+     "url": "https://www.socialalpha.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "investor-or-portfolio-page",
+   "cat": "Investor or portfolio page",
+   "items": [
+    {
+     "name": "Accel",
+     "url": "https://www.accel.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Peak XV Partners",
+     "url": "https://www.peakxv.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Nexus Venture Partners",
+     "url": "https://nexusvp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Elevation Capital",
+     "url": "https://elevationcapital.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Lightspeed",
+     "url": "https://lsvp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "3one4 Capital",
+     "url": "https://3one4capital.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Blume Ventures",
+     "url": "https://blume.vc",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Stellaris Venture Partners",
+     "url": "https://www.stellarisvp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Chiratae Ventures",
+     "url": "https://www.chiratae.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Kalaari Capital",
+     "url": "https://www.kalaari.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "India Quotient",
+     "url": "https://www.indiaquotient.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Arkam Ventures",
+     "url": "https://arkamvc.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Athera Venture Partners",
+     "url": "https://www.atheravp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Exfinity Venture Partners",
+     "url": "https://www.exfinityventures.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Z47",
+     "url": "https://www.z47.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Indian Angel Network",
+     "url": "https://www.indianangelnetwork.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Omnivore",
+     "url": "https://www.omnivore.vc",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Capital-A",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "growX Ventures",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Speciale Invest",
+     "url": "https://specialeinvest.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "pi Ventures",
+     "url": "https://www.piventures.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Inflexor Ventures",
+     "url": "https://www.inflexor.vc",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "YourNest",
+     "url": "https://www.yournest.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Bharat Innovation Fund",
+     "url": "https://bharatinnovationfund.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Ideaspring Capital",
+     "url": "https://www.ideaspringcap.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Ankur Capital",
+     "url": "https://www.ankurcapital.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Avaana Capital",
+     "url": "https://avaanacapital.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Transition VC",
+     "url": "https://www.transitionvc.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "HealthQuad",
+     "url": "https://healthquad.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "HealthKois",
+     "url": "https://healthkois.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Eight Roads Ventures",
+     "url": "https://eightroads.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Andreessen Horowitz",
+     "url": "https://a16z.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Sequoia Capital",
+     "url": "https://sequoiacap.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Founders Fund",
+     "url": "https://foundersfund.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Lux Capital",
+     "url": "https://www.luxcapital.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Khosla Ventures",
+     "url": "https://www.khoslaventures.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "DCVC",
+     "url": "https://www.dcvc.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Eclipse",
+     "url": "https://eclipse.capital",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "General Catalyst",
+     "url": "https://www.generalcatalyst.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Bessemer Venture Partners",
+     "url": "https://www.bvp.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Innovation Endeavors",
+     "url": "https://www.innovationendeavors.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Playground Global",
+     "url": "https://playground.global",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "SOSV",
+     "url": "https://sosv.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "TDK Ventures",
+     "url": "https://tdk-ventures.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Applied Ventures",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Intel Capital",
+     "url": "https://www.intelcapital.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NVIDIA NVentures",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "patent-record",
+   "cat": "Patent record",
+   "items": [
+    {
+     "name": "Google Patents",
+     "url": "https://patents.google.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Indian Patent Office",
+     "url": "https://ipindia.gov.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "WIPO PATENTSCOPE",
+     "url": "https://patentscope.wipo.int",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Espacenet",
+     "url": "https://worldwide.espacenet.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "clinical-or-regulatory-record",
+   "cat": "Clinical or regulatory record",
+   "items": [
+    {
+     "name": "Clinical Trials Registry India",
+     "url": "https://ctri.nic.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ClinicalTrials.gov",
+     "url": "https://clinicaltrials.gov",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CDSCO",
+     "url": "https://cdsco.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "US FDA databases",
+     "url": "https://www.fda.gov",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "procurement-or-contract",
+   "cat": "Procurement or contract",
+   "items": [
+    {
+     "name": "Central Public Procurement Portal",
+     "url": "https://eprocure.gov.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Government e-Marketplace",
+     "url": "https://gem.gov.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "hiring-or-founder-signal",
+   "cat": "Hiring or founder signal",
+   "items": [
+    {
+     "name": "LinkedIn public posts",
+     "url": "https://www.linkedin.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Wellfound",
+     "url": "https://wellfound.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Cutshort",
+     "url": "https://cutshort.io",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Company career pages",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "event-or-competition",
+   "cat": "Event or competition",
+   "items": [
+    {
+     "name": "SEMICON India",
+     "url": "https://www.semiconindia.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Aero India",
+     "url": "https://www.aeroindia.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Bengaluru Tech Summit",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "India Space Congress",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Medical Fair India",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BioAsia",
+     "url": "https://bioasia.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Global Bio-India",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Startup Mahakumbh",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Huddle Global",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "research-report",
+   "cat": "Research report",
+   "items": [
+    {
+     "name": "Bain",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BCG",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "McKinsey",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Deloitte",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "EY",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "PwC",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "KPMG",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IVCA",
+     "url": "https://ivca.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CII",
+     "url": "https://www.cii.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "FICCI",
+     "url": "https://ficci.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Invest India",
+     "url": "https://www.investindia.gov.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IBEF",
+     "url": "https://www.ibef.org",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "investment-database-or-aggregator",
+   "cat": "Investment database or aggregator",
+   "items": [
+    {
+     "name": "FundUp",
+     "url": "https://fundup.ai",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Tracxn public page",
+     "url": "https://tracxn.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Tracxn export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Venture Intelligence export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "PitchBook export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Crunchbase export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "PrivateCircle export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Tofler export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Dealroom export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "TheKredible export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "founder-meeting",
+   "cat": "Founder meeting",
+   "items": [
+    {
+     "name": "Founder meetings",
+     "url": "",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "network-referral",
+   "cat": "Network referral",
+   "items": [
+    {
+     "name": "Referral form",
+     "url": "",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  {
+   "id": "manual-entry",
+   "cat": "Manual entry",
+   "items": [
+    {
+     "name": "Added in Claude",
+     "url": "",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  }
+ ],
+ "modes": {
+  "quick": {
+   "name": "Quick Run",
+   "about": "Recent funding, major developments and watchlist news.",
+   "budget": 30,
+   "lookback": 3,
+   "depth": "basic",
+   "cats": [
+    "Business and financial media",
+    "Startup, VC and PE news"
+   ],
+   "minSrc": 20,
+   "minSub": 50,
+   "sat": 3,
+   "auto": true,
+   "maxBatches": 2,
+   "n": 1,
+   "unit": "days"
+  },
+  "general": {
+   "name": "General Run",
+   "about": "Regular discovery across news, government, accelerators and your own sources.",
+   "budget": 100,
+   "lookback": 7,
+   "depth": "detailed",
+   "cats": [
+    "Business and financial media",
+    "Startup, VC and PE news",
+    "Government and grants",
+    "Early discovery",
+    "Healthcare and life sciences",
+    "Enterprise AI and DeepTech"
+   ],
+   "minSrc": 20,
+   "minSub": 90,
+   "sat": 4,
+   "auto": true,
+   "maxBatches": 4,
+   "n": 2,
+   "unit": "days"
+  },
+  "deep": {
+   "name": "Deep Run",
+   "about": "Everything in a General Run, plus research, patents, grants, trials, contracts and companies that news misses.",
+   "budget": 250,
+   "lookback": 30,
+   "depth": "advanced",
+   "cats": [],
+   "minSrc": 40,
+   "minSub": 100,
+   "sat": 6,
+   "auto": true,
+   "maxBatches": 8,
+   "n": 1,
+   "unit": "weeks"
+  }
+ },
+ "angles": [
+  {
+   "k": "funding",
+   "n": "Recent funding and new investments",
+   "from": "quick"
+  },
+  {
+   "k": "news",
+   "n": "Major company developments and breaking news",
+   "from": "quick"
+  },
+  {
+   "k": "watch",
+   "n": "Watchlist companies and conditions set for passed companies",
+   "from": "quick"
+  },
+  {
+   "k": "gov",
+   "n": "Government announcements",
+   "from": "general"
+  },
+  {
+   "k": "cohorts",
+   "n": "Accelerator cohorts",
+   "from": "general"
+  },
+  {
+   "k": "company",
+   "n": "Company announcements and launches",
+   "from": "general"
+  },
+  {
+   "k": "hiring",
+   "n": "Founder and hiring signals",
+   "from": "general"
+  },
+  {
+   "k": "papers",
+   "n": "Research papers and commercial spin-outs",
+   "from": "deep"
+  },
+  {
+   "k": "patents",
+   "n": "Patents and intellectual property",
+   "from": "deep"
+  },
+  {
+   "k": "tto",
+   "n": "University technology transfer, incubators and research institutions",
+   "from": "deep"
+  },
+  {
+   "k": "grants",
+   "n": "Government grant recipients",
+   "from": "deep"
+  },
+  {
+   "k": "trials",
+   "n": "Clinical trial registries and regulatory announcements",
+   "from": "deep"
+  },
+  {
+   "k": "portfolio",
+   "n": "Investment fund portfolio changes",
+   "from": "deep"
+  },
+  {
+   "k": "reports",
+   "n": "Bank, consulting and industry reports",
+   "from": "deep"
+  },
+  {
+   "k": "techblogs",
+   "n": "Corporate technology blogs",
+   "from": "deep"
+  },
+  {
+   "k": "events",
+   "n": "Conference and exhibition directories",
+   "from": "deep"
+  },
+  {
+   "k": "founders",
+   "n": "Emerging founders and companies in stealth or before institutional funding",
+   "from": "deep"
+  },
+  {
+   "k": "contracts",
+   "n": "Partnerships, procurement and contract awards",
+   "from": "deep"
+  },
+  {
+   "k": "global",
+   "n": "Global themes and Indian counterparts, along the value chain",
+   "from": "deep"
+  },
+  {
+   "k": "missed",
+   "n": "Overlooked companies and under-researched areas",
+   "from": "deep"
+  },
+  {
+   "k": "passed",
+   "n": "Passed companies with material milestones",
+   "from": "deep"
+  }
+ ]
+}

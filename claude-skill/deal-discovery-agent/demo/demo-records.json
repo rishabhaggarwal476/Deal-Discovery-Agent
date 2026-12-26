@@ -1,0 +1,3528 @@
+{
+ "records": {
+  "settings/main": {
+   "schema": 1,
+   "fund": "",
+   "mandate": {
+    "geography": "India",
+    "chequeMin": "",
+    "chequeMax": "",
+    "ownership": "",
+    "exclude": "Consumer-first AI; Consumer apps; entertainment; consulting without a product; thin wrappers around another firm's AI model",
+    "prefer": "Founders with deep domain skill, owned technology, products that can sell worldwide",
+    "currency": "₹ crore"
+   },
+   "sectors": [
+    {
+     "name": "Healthcare and Life Sciences",
+     "short": "Healthcare",
+     "share": 45,
+     "fit": 5
+    },
+    {
+     "name": "AI and Enterprise Technology",
+     "short": "Enterprise AI",
+     "share": 25,
+     "fit": 5
+    },
+    {
+     "name": "DeepTech and Industrial",
+     "short": "DeepTech",
+     "share": 30,
+     "fit": 5
+    }
+   ],
+   "subs": {
+    "Healthcare and Life Sciences": [
+     "Medical devices and MedTech",
+     "Biotechnology and life sciences",
+     "Healthcare enterprise technology"
+    ],
+    "AI and Enterprise Technology": [
+     "Enterprise AI and workflow automation",
+     "Vertical AI",
+     "AI infrastructure",
+     "Physical and DeepTech AI"
+    ],
+    "DeepTech and Industrial": [
+     "Robotics and automation",
+     "Robotics components",
+     "Semiconductors",
+     "Photonics and optical technology",
+     "Civil nuclear and advanced energy",
+     "Space technology",
+     "Aerospace, defence and maritime",
+     "Advanced manufacturing",
+     "Advanced materials and critical minerals",
+     "Energy and climate technology",
+     "Quantum and emerging technology"
+    ]
+   },
+   "stages": {
+    "Pre-seed": true,
+    "Seed": true,
+    "Pre-Series A": true,
+    "Series A": true,
+    "Bootstrapped": true,
+    "Grant-funded": true,
+    "Research spin-out": true,
+    "Series B": false,
+    "Growth": false
+   },
+   "weights": [
+    {
+     "ver": "1.0",
+     "from": "",
+     "w": [
+      15,
+      20,
+      20,
+      15,
+      15,
+      10,
+      5
+     ]
+    }
+   ],
+   "activeWeights": "1.0",
+   "thresholds": {
+    "priority": 85,
+    "conversation": 75,
+    "research": 65,
+    "monitor": 50,
+    "topCoverage": 0.7,
+    "anyCoverage": 0.4
+   },
+   "evidenceWeights": {
+    "Verified": 1,
+    "Single source": 0.7,
+    "Company-reported": 0.5,
+    "Internal observation": 0.4,
+    "Conflicting": 0.35,
+    "Assumption": 0.2,
+    "AI analysis": 0
+   },
+   "reliability": {
+    "High": 1,
+    "Medium": 0.9,
+    "Low": 0.75
+   },
+   "extractWeight": 0.8,
+   "maxPerCycle": 30,
+   "windows": "30, 90, 180",
+   "inrPerUsd": 92.5,
+   "team": [],
+   "workspaceUrl": "",
+   "notion": "",
+   "drive": "",
+   "sheet": "",
+   "runBudget": 40,
+   "runScope": null,
+   "xlsxAfter": false,
+   "mandateVersion": 1,
+   "lastRun": "2026-12-23T11:06:43Z"
+  },
+  "themes/surgical-robotics": {
+   "id": "surgical-robotics",
+   "name": "Surgical robotics",
+   "why": "Smaller hospitals need lower-cost systems",
+   "priority": 1,
+   "sector": "Healthcare and Life Sciences",
+   "keywords": "surgical robot; robotic surgery; surgical navigation; endoscopic robot",
+   "exclude": "Distributors of imported systems",
+   "status": "Active",
+   "match": "surgical robot",
+   "last": ""
+  },
+  "themes/point-of-care-diagnostics": {
+   "id": "point-of-care-diagnostics",
+   "name": "Point-of-care diagnostics",
+   "why": "Testing is moving from laboratories to clinics",
+   "priority": 1,
+   "sector": "Healthcare and Life Sciences",
+   "keywords": "point-of-care; handheld diagnostic; rapid test; clinic screening",
+   "exclude": "Laboratory service chains",
+   "status": "Active",
+   "match": "diagnos",
+   "last": ""
+  },
+  "themes/ai-enabled-drug-discovery": {
+   "id": "ai-enabled-drug-discovery",
+   "name": "AI-enabled drug discovery",
+   "why": "Indian science teams can build platforms for global partners",
+   "priority": 2,
+   "sector": "Healthcare and Life Sciences",
+   "keywords": "drug discovery AI; protein design; peptide discovery",
+   "exclude": "Contract research without own platform",
+   "status": "Active",
+   "match": "discovery",
+   "last": ""
+  },
+  "themes/enterprise-ai-for-finance": {
+   "id": "enterprise-ai-for-finance",
+   "name": "Enterprise AI for finance",
+   "why": "Large, rule-heavy workflows with measurable savings",
+   "priority": 1,
+   "sector": "AI and Enterprise Technology",
+   "keywords": "accounts payable AI; finance agents; BFSI AI; reconciliation automation",
+   "exclude": "Consumer finance apps",
+   "status": "Active",
+   "match": "BFSI",
+   "last": ""
+  },
+  "themes/ai-governance-and-assurance": {
+   "id": "ai-governance-and-assurance",
+   "name": "AI governance and assurance",
+   "why": "Companies need control before wide use of AI agents",
+   "priority": 2,
+   "sector": "AI and Enterprise Technology",
+   "keywords": "AI governance; agent testing; AI security; model evaluation",
+   "exclude": "",
+   "status": "Active",
+   "match": "AI governance",
+   "last": ""
+  },
+  "themes/indian-alternatives-to-us-enterprise-ai": {
+   "id": "indian-alternatives-to-us-enterprise-ai",
+   "name": "Indian alternatives to US enterprise AI",
+   "why": "Proven global categories with an Indian cost or data advantage",
+   "priority": 2,
+   "sector": "AI and Enterprise Technology",
+   "keywords": "India AI agent startup; vertical AI India",
+   "exclude": "Copies without product difference",
+   "status": "Active",
+   "match": "agents",
+   "last": ""
+  },
+  "themes/semiconductor-components": {
+   "id": "semiconductor-components",
+   "name": "Semiconductor components",
+   "why": "Policy support and local design talent",
+   "priority": 1,
+   "sector": "DeepTech and Industrial",
+   "keywords": "fabless; analog chip; power semiconductor; SiC; tape-out; design win",
+   "exclude": "Trading companies",
+   "status": "Active",
+   "match": "chip",
+   "last": ""
+  },
+  "themes/robotics-components": {
+   "id": "robotics-components",
+   "name": "Robotics components",
+   "why": "Each robot needs many precise parts, mostly imported",
+   "priority": 1,
+   "sector": "DeepTech and Industrial",
+   "keywords": "actuator; servo; harmonic drive; encoder; gripper; tactile sensor",
+   "exclude": "Importers",
+   "status": "Active",
+   "match": "motor",
+   "last": ""
+  },
+  "themes/silicon-photonics": {
+   "id": "silicon-photonics",
+   "name": "Silicon photonics",
+   "why": "AI computing needs faster optical links",
+   "priority": 2,
+   "sector": "DeepTech and Industrial",
+   "keywords": "silicon photonics; optical interconnect; photonic chip; LiDAR",
+   "exclude": "",
+   "status": "Active",
+   "match": "optical",
+   "last": ""
+  },
+  "themes/civil-nuclear-supply-chains": {
+   "id": "civil-nuclear-supply-chains",
+   "name": "Civil nuclear supply chains",
+   "why": "New rules allow private firms into specified activities",
+   "priority": 2,
+   "sector": "DeepTech and Industrial",
+   "keywords": "nuclear instrumentation; small modular reactor; radiation detection; fusion",
+   "exclude": "Any non-civil use",
+   "status": "Active",
+   "match": "reactor",
+   "last": ""
+  },
+  "themes/space-components": {
+   "id": "space-components",
+   "name": "Space components",
+   "why": "Satellite makers want local, qualified parts",
+   "priority": 2,
+   "sector": "DeepTech and Industrial",
+   "keywords": "satellite component; optical terminal; space motor; ground station",
+   "exclude": "",
+   "status": "Active",
+   "match": "satellite",
+   "last": ""
+  },
+  "themes/precision-manufacturing": {
+   "id": "precision-manufacturing",
+   "name": "Precision manufacturing",
+   "why": "Global buyers are adding suppliers outside China",
+   "priority": 1,
+   "sector": "DeepTech and Industrial",
+   "keywords": "precision components; CNC automation; metrology; machine vision",
+   "exclude": "Job shops without own process",
+   "status": "Active",
+   "match": "precision",
+   "last": ""
+  },
+  "themes/critical-minerals-and-recycling": {
+   "id": "critical-minerals-and-recycling",
+   "name": "Critical minerals and recycling",
+   "why": "Supply security and new recovery rules",
+   "priority": 3,
+   "sector": "DeepTech and Industrial",
+   "keywords": "battery recycling; critical mineral recovery; magnet recycling",
+   "exclude": "Scrap traders",
+   "status": "Inactive",
+   "match": "recycl",
+   "last": ""
+  },
+  "sources/startup-and-business-news": {
+   "id": "startup-and-business-news",
+   "cat": "Startup and business news",
+   "items": [
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Inc42",
+     "url": "https://inc42.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Entrackr",
+     "url": "https://entrackr.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Indian Startup News",
+     "url": "https://indianstartupnews.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "StartupTalky",
+     "url": "https://startuptalky.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Launchbase",
+     "url": "https://launchbase.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "StartupFeed",
+     "url": "https://startupfeed.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BW Disrupt",
+     "url": "https://www.bwdisrupt.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "FinSMEs",
+     "url": "https://www.finsmes.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "TICE News",
+     "url": "https://www.tice.news",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "ETtech",
+     "url": "https://economictimes.indiatimes.com/tech",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Financial Express",
+     "url": "https://www.financialexpress.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "The Business Times",
+     "url": "https://www.businesstimes.com.sg",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Moneycontrol",
+     "url": "https://www.moneycontrol.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Forbes India",
+     "url": "https://www.forbesindia.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Entrepreneur India",
+     "url": "https://www.entrepreneur.com/en-in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "CNBC-TV18",
+     "url": "https://www.cnbctv18.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Fortune India",
+     "url": "https://www.fortuneindia.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Medianama",
+     "url": "https://www.medianama.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Pulse 2.0",
+     "url": "https://pulse2.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "The Ken",
+     "url": "https://the-ken.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "The Morning Context",
+     "url": "https://themorningcontext.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "VCCircle",
+     "url": "https://www.vccircle.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "DealStreetAsia",
+     "url": "https://www.dealstreetasia.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    }
+   ]
+  },
+  "sources/healthcare-intelligence": {
+   "id": "healthcare-intelligence",
+   "cat": "Healthcare intelligence",
+   "items": [
+    {
+     "name": "BioSpectrum India",
+     "url": "https://www.biospectrumindia.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ETHealthworld",
+     "url": "https://health.economictimes.indiatimes.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Express Healthcare",
+     "url": "https://www.expresshealthcare.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Express Pharma",
+     "url": "https://www.expresspharma.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "eHealth Magazine",
+     "url": "https://ehealth.eletsonline.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Medical Dialogues",
+     "url": "https://medicaldialogues.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Pharmabiz",
+     "url": "https://www.pharmabiz.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Healthcare Radius",
+     "url": "https://www.healthcareradius.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "MedTech Dive",
+     "url": "https://www.medtechdive.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Fierce Biotech",
+     "url": "https://www.fiercebiotech.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Fierce Pharma",
+     "url": "https://www.fiercepharma.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "STAT News",
+     "url": "https://www.statnews.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "BioWorld",
+     "url": "https://www.bioworld.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "PharmaTimes",
+     "url": "https://pharmatimes.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Apollo Hospitals",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Narayana Health",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Manipal Hospitals",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Fortis Healthcare",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Max Healthcare",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AIIMS",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CMC Vellore",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Tata Memorial Centre",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/ai-and-enterprise-publication": {
+   "id": "ai-and-enterprise-publication",
+   "cat": "AI and enterprise publication",
+   "items": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AIM Research",
+     "url": "https://aimresearch.co",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NASSCOM",
+     "url": "https://nasscom.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "SaaSBoomi",
+     "url": "https://saasboomi.org",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "The Product Folks",
+     "url": "https://www.theproductfolks.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "ET CIO",
+     "url": "https://cio.economictimes.indiatimes.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "MIT Technology Review",
+     "url": "https://www.technologyreview.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Hugging Face company pages",
+     "url": "https://huggingface.co",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "GitHub organisation pages",
+     "url": "https://github.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    },
+    {
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com",
+     "sector": "AI and Enterprise Technology",
+     "priority": 2,
+     "sub": "Partly",
+     "used": ""
+    }
+   ]
+  },
+  "sources/deeptech-and-industrial-publication": {
+   "id": "deeptech-and-industrial-publication",
+   "cat": "DeepTech and industrial publication",
+   "items": [
+    {
+     "name": "The Deep Tech",
+     "url": "https://thedeeptech.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Electronics For You",
+     "url": "https://www.electronicsforu.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ElectronicsB2B",
+     "url": "https://www.electronicsb2b.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "EE Times",
+     "url": "https://www.eetimes.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Semiconductor Engineering",
+     "url": "https://semiengineering.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "The Robot Report",
+     "url": "https://www.therobotreport.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "SpaceNews",
+     "url": "https://spacenews.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Semiconductor Today",
+     "url": "https://www.semiconductor-today.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Robotics Business Review",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Robotics 24/7",
+     "url": "https://www.robotics247.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Automation World",
+     "url": "https://www.automationworld.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Photonics Media",
+     "url": "https://www.photonics.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Optics.org",
+     "url": "https://optics.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Manufacturing Today India",
+     "url": "https://www.manufacturingtodayindia.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Evertiq",
+     "url": "https://evertiq.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ESG Today",
+     "url": "https://www.esgtoday.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Newzino",
+     "url": "https://newzino.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/government-or-grant": {
+   "id": "government-or-grant",
+   "cat": "Government or grant",
+   "items": [
+    {
+     "name": "Press Information Bureau",
+     "url": "https://www.pib.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Startup India",
+     "url": "https://www.startupindia.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Technology Development Board",
+     "url": "https://tdb.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Atal Innovation Mission",
+     "url": "https://aim.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "DPIIT",
+     "url": "https://dpiit.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Department of Science and Technology",
+     "url": "https://dst.gov.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BIRAC",
+     "url": "https://birac.nic.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Department of Biotechnology",
+     "url": "https://dbtindia.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ICMR",
+     "url": "https://www.icmr.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "National Health Mission innovation",
+     "url": "https://nhm.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Google.org",
+     "url": "https://www.google.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IndiaAI Mission",
+     "url": "https://indiaai.gov.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "MeitY",
+     "url": "https://www.meity.gov.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "MeitY Startup Hub",
+     "url": "https://msh.meity.gov.in",
+     "sector": "AI and Enterprise Technology",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "India Semiconductor Mission",
+     "url": "https://ism.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Design Linked Incentive scheme",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Chips to Startup programme",
+     "url": "https://c2s.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "iDEX",
+     "url": "https://idex.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Defence India Startup Challenge",
+     "url": "https://idex.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "DRDO commercialisation",
+     "url": "https://www.drdo.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IN-SPACe",
+     "url": "https://www.inspace.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ISRO commercialisation",
+     "url": "https://www.isro.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "National Quantum Mission",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Technology Innovation Hubs",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Department of Atomic Energy",
+     "url": "https://dae.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Karnataka ELEVATE",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Kerala Startup Mission",
+     "url": "https://startupmission.kerala.gov.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "T-Hub",
+     "url": "https://t-hub.co",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "StartupTN",
+     "url": "https://startuptn.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Maharashtra State Innovation Society",
+     "url": "https://msins.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Other state startup missions",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/research-institution-or-incubator": {
+   "id": "research-institution-or-incubator",
+   "cat": "Research institution or incubator",
+   "items": [
+    {
+     "name": "Indian Institute of Science",
+     "url": "https://iisc.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Madras Incubation Cell",
+     "url": "https://incubation.iitm.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Madras Research Park",
+     "url": "https://respark.iitm.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Bombay SINE",
+     "url": "https://sineiitb.org",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Delhi FITT",
+     "url": "https://fitt-iitd.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Kanpur SIIC",
+     "url": "https://siicincubator.com",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIIT Hyderabad",
+     "url": "https://cie.iiit.ac.in",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Hyderabad",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Kharagpur",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Roorkee",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IIT Guwahati",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BITS Pilani incubators",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "University technology transfer offices",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CSIR laboratories",
+     "url": "https://www.csir.res.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "C-CAMP",
+     "url": "https://www.ccamp.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Venture Center Pune",
+     "url": "https://www.venturecenter.co.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IKP Knowledge Park",
+     "url": "https://www.ikpknowledgepark.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AIC-CCMB",
+     "url": "https://aic.ccmb.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NIPER institutions",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NCBS",
+     "url": "https://www.ncbs.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "inStem",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "JNCASR",
+     "url": "https://www.jncasr.ac.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "THSTI",
+     "url": "https://thsti.res.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "HTIC MedTech Incubator",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AMTZ MediValley",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Institute for Plasma Research",
+     "url": "https://www.ipr.res.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/accelerator-programme": {
+   "id": "accelerator-programme",
+   "cat": "Accelerator programme",
+   "items": [
+    {
+     "name": "Y Combinator",
+     "url": "https://www.ycombinator.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Antler",
+     "url": "https://www.antler.co",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Entrepreneur First",
+     "url": "https://www.joinef.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Accel Atoms",
+     "url": "https://atoms.accel.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Peak XV Surge",
+     "url": "https://www.surgeahead.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Techstars",
+     "url": "https://www.techstars.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Google for Startups",
+     "url": "https://startup.google.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Microsoft for Startups",
+     "url": "https://www.microsoft.com/startups",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "AWS accelerator programmes",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NVIDIA Inception",
+     "url": "https://www.nvidia.com/startups",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Axilor",
+     "url": "https://axilor.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "MedTech Innovator",
+     "url": "https://medtechinnovator.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Villgro",
+     "url": "https://villgro.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Social Alpha",
+     "url": "https://www.socialalpha.org",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/investor-or-portfolio-page": {
+   "id": "investor-or-portfolio-page",
+   "cat": "Investor or portfolio page",
+   "items": [
+    {
+     "name": "Accel",
+     "url": "https://www.accel.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Peak XV Partners",
+     "url": "https://www.peakxv.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Nexus Venture Partners",
+     "url": "https://nexusvp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Elevation Capital",
+     "url": "https://elevationcapital.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Lightspeed",
+     "url": "https://lsvp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "3one4 Capital",
+     "url": "https://3one4capital.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Blume Ventures",
+     "url": "https://blume.vc",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Stellaris Venture Partners",
+     "url": "https://www.stellarisvp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Chiratae Ventures",
+     "url": "https://www.chiratae.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Kalaari Capital",
+     "url": "https://www.kalaari.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "India Quotient",
+     "url": "https://www.indiaquotient.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Arkam Ventures",
+     "url": "https://arkamvc.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Athera Venture Partners",
+     "url": "https://www.atheravp.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Exfinity Venture Partners",
+     "url": "https://www.exfinityventures.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Z47",
+     "url": "https://www.z47.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Indian Angel Network",
+     "url": "https://www.indianangelnetwork.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Omnivore",
+     "url": "https://www.omnivore.vc",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Capital-A",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "growX Ventures",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Speciale Invest",
+     "url": "https://specialeinvest.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "pi Ventures",
+     "url": "https://www.piventures.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Inflexor Ventures",
+     "url": "https://www.inflexor.vc",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "YourNest",
+     "url": "https://www.yournest.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Bharat Innovation Fund",
+     "url": "https://bharatinnovationfund.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Ideaspring Capital",
+     "url": "https://www.ideaspringcap.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Ankur Capital",
+     "url": "https://www.ankurcapital.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Avaana Capital",
+     "url": "https://avaanacapital.com",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Transition VC",
+     "url": "https://www.transitionvc.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "HealthQuad",
+     "url": "https://healthquad.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "HealthKois",
+     "url": "https://healthkois.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Eight Roads Ventures",
+     "url": "https://eightroads.com",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Andreessen Horowitz",
+     "url": "https://a16z.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Sequoia Capital",
+     "url": "https://sequoiacap.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Founders Fund",
+     "url": "https://foundersfund.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Lux Capital",
+     "url": "https://www.luxcapital.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Khosla Ventures",
+     "url": "https://www.khoslaventures.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "DCVC",
+     "url": "https://www.dcvc.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Eclipse",
+     "url": "https://eclipse.capital",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "General Catalyst",
+     "url": "https://www.generalcatalyst.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Bessemer Venture Partners",
+     "url": "https://www.bvp.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Innovation Endeavors",
+     "url": "https://www.innovationendeavors.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Playground Global",
+     "url": "https://playground.global",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "SOSV",
+     "url": "https://sosv.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "TDK Ventures",
+     "url": "https://tdk-ventures.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Applied Ventures",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Intel Capital",
+     "url": "https://www.intelcapital.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "NVIDIA NVentures",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/patent-record": {
+   "id": "patent-record",
+   "cat": "Patent record",
+   "items": [
+    {
+     "name": "Google Patents",
+     "url": "https://patents.google.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Indian Patent Office",
+     "url": "https://ipindia.gov.in",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "WIPO PATENTSCOPE",
+     "url": "https://patentscope.wipo.int",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Espacenet",
+     "url": "https://worldwide.espacenet.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/clinical-or-regulatory-record": {
+   "id": "clinical-or-regulatory-record",
+   "cat": "Clinical or regulatory record",
+   "items": [
+    {
+     "name": "Clinical Trials Registry India",
+     "url": "https://ctri.nic.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "ClinicalTrials.gov",
+     "url": "https://clinicaltrials.gov",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CDSCO",
+     "url": "https://cdsco.gov.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "US FDA databases",
+     "url": "https://www.fda.gov",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/procurement-or-contract": {
+   "id": "procurement-or-contract",
+   "cat": "Procurement or contract",
+   "items": [
+    {
+     "name": "Central Public Procurement Portal",
+     "url": "https://eprocure.gov.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Government e-Marketplace",
+     "url": "https://gem.gov.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/hiring-or-founder-signal": {
+   "id": "hiring-or-founder-signal",
+   "cat": "Hiring or founder signal",
+   "items": [
+    {
+     "name": "LinkedIn public posts",
+     "url": "https://www.linkedin.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Wellfound",
+     "url": "https://wellfound.com",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Cutshort",
+     "url": "https://cutshort.io",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Company career pages",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/event-or-competition": {
+   "id": "event-or-competition",
+   "cat": "Event or competition",
+   "items": [
+    {
+     "name": "SEMICON India",
+     "url": "https://www.semiconindia.org",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Aero India",
+     "url": "https://www.aeroindia.gov.in",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Bengaluru Tech Summit",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "India Space Congress",
+     "url": "",
+     "sector": "DeepTech and Industrial",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Medical Fair India",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BioAsia",
+     "url": "https://bioasia.in",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Global Bio-India",
+     "url": "",
+     "sector": "Healthcare and Life Sciences",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Startup Mahakumbh",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Huddle Global",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/research-report": {
+   "id": "research-report",
+   "cat": "Research report",
+   "items": [
+    {
+     "name": "Bain",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "BCG",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "McKinsey",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Deloitte",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "EY",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "PwC",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "KPMG",
+     "url": "",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IVCA",
+     "url": "https://ivca.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "CII",
+     "url": "https://www.cii.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "FICCI",
+     "url": "https://ficci.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Invest India",
+     "url": "https://www.investindia.gov.in",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "IBEF",
+     "url": "https://www.ibef.org",
+     "sector": "All",
+     "priority": 3,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/investment-database-or-aggregator": {
+   "id": "investment-database-or-aggregator",
+   "cat": "Investment database or aggregator",
+   "items": [
+    {
+     "name": "FundUp",
+     "url": "https://fundup.ai",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Tracxn public page",
+     "url": "https://tracxn.com",
+     "sector": "All",
+     "priority": 2,
+     "sub": "No",
+     "used": ""
+    },
+    {
+     "name": "Tracxn export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Venture Intelligence export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "PitchBook export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Crunchbase export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "PrivateCircle export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Tofler export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "Dealroom export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    },
+    {
+     "name": "TheKredible export",
+     "url": "",
+     "sector": "All",
+     "priority": 2,
+     "sub": "Yes",
+     "used": ""
+    }
+   ]
+  },
+  "sources/founder-meeting": {
+   "id": "founder-meeting",
+   "cat": "Founder meeting",
+   "items": [
+    {
+     "name": "Founder meetings",
+     "url": "",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/network-referral": {
+   "id": "network-referral",
+   "cat": "Network referral",
+   "items": [
+    {
+     "name": "Referral form",
+     "url": "",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "sources/manual-entry": {
+   "id": "manual-entry",
+   "cat": "Manual entry",
+   "items": [
+    {
+     "name": "Added in Claude",
+     "url": "",
+     "sector": "All",
+     "priority": 1,
+     "sub": "No",
+     "used": ""
+    }
+   ]
+  },
+  "companies/DEMO-0001": {
+   "country": "India",
+   "critical": "Who pays for Tapestry today?",
+   "desc": "Packs many genetic tests into a few lab reactions using coding methods.",
+   "diff": "Reads resistance to 15 drugs from two reactions, in development",
+   "discovered": "2026-12-23",
+   "events": [
+    {
+     "cat": "Grant award",
+     "date": "2026-12-07",
+     "found": "2026-12-23",
+     "material": true,
+     "text": "$499,651 from the Gates Foundation for a tuberculosis resistance test",
+     "url": "https://indianstartupnews.com/funding/gates-foundation-backs-bengalurus-algorithmic-biologics-with-500000-to-develop-a-tb-drug-resistance-test-12873621"
+    },
+    {
+     "found": "2026-12-23",
+     "material": false,
+     "date": "2024-02",
+     "cat": "Funding",
+     "type": "equity",
+     "round": "Pre-Series A",
+     "amount": 2.5,
+     "currency": "USD m",
+     "cr": 23.13,
+     "text": "Pre-Series A: $2.5m led by Bharat Innovation Fund",
+     "url": "https://indianstartupnews.com/funding/gates-foundation-backs-bengalurus-algorithmic-biologics-with-500000-to-develop-a-tb-drug-resistance-test-12873621"
+    },
+    {
+     "found": "2026-12-23",
+     "material": false,
+     "date": "2022-01",
+     "cat": "Funding",
+     "type": "equity",
+     "round": "Seed",
+     "text": "Seed: undisclosed, from Axilor",
+     "url": "https://indianstartupnews.com/funding/gates-foundation-backs-bengalurus-algorithmic-biologics-with-500000-to-develop-a-tb-drug-resistance-test-12873621"
+    }
+   ],
+   "evidence": [
+    {
+     "cat": "Grant",
+     "claim": "Funding for affordable tools to detect tuberculosis drug resistance, July 2026",
+     "pdate": "2026-08-01",
+     "pub": "Gates Foundation",
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "rel": "High",
+     "status": "Verified",
+     "title": "Algorithmic Biologics, committed grants",
+     "url": "https://www.gatesfoundation.org/about/committed-grants/2026/08/inv-100279"
+    },
+    {
+     "cat": "Grant",
+     "claim": "$499,651 from the Gates Foundation for a tuberculosis test",
+     "pdate": "2026-12-07",
+     "pub": "Indian Startup News",
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "rel": "Medium",
+     "status": "Verified",
+     "title": "Gates Foundation backs Algorithmic Biologics",
+     "url": "https://indianstartupnews.com/funding/gates-foundation-backs-bengalurus-algorithmic-biologics-with-500000-to-develop-a-tb-drug-resistance-test-12873621"
+    },
+    {
+     "cat": "Founders",
+     "claim": "Founded in 2021 by Gopalkrishnan and Hiranjith H, who earlier worked at MedGenome",
+     "pdate": "2026-12-07",
+     "pub": "Indian Startup News",
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "rel": "Medium",
+     "status": "Single source",
+     "title": "Gates Foundation backs Algorithmic Biologics",
+     "url": "https://indianstartupnews.com/funding/gates-foundation-backs-bengalurus-algorithmic-biologics-with-500000-to-develop-a-tb-drug-resistance-test-12873621"
+    },
+    {
+     "cat": "Patent",
+     "claim": "Five patent applications and a CE-IVD mark for Tapestry",
+     "pub": "YourStory",
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "rel": "Medium",
+     "status": "Company-reported",
+     "title": "AlgoBio company profile",
+     "url": "https://cwv.yourstory.com/companies/algobio"
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "cat": "Funding",
+     "claim": "$2.5m pre-Series A led by Bharat Innovation Fund, February 2024",
+     "title": "Gates Foundation backs Algorithmic Biologics",
+     "pub": "Indian Startup News",
+     "url": "https://indianstartupnews.com/funding/gates-foundation-backs-bengalurus-algorithmic-biologics-with-500000-to-develop-a-tb-drug-resistance-test-12873621",
+     "pdate": "2026-12-07",
+     "conflict": ""
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Verified",
+     "rel": "High",
+     "cat": "Grant",
+     "claim": "$499,651 committed in July 2026 for 11 months",
+     "title": "Committed grants: Algorithmic Biologics",
+     "pub": "Gates Foundation",
+     "url": "https://www.gatesfoundation.org/about/committed-grants/2026/08/inv-100279",
+     "pdate": "2026-08-01",
+     "conflict": ""
+    }
+   ],
+   "flags": {
+    "grant": true,
+    "patent": true
+   },
+   "formerNames": [
+    "AlgoBio"
+   ],
+   "founded": 2021,
+   "founderBg": "Gopalkrishnan is an IIT Bombay professor who studied at the University of Southern California. Hiranjith worked at MedGenome.",
+   "founders": "Manoj Gopalkrishnan, Hiranjith H",
+   "funding": "$2.5m pre-Series A in February 2024, an undisclosed seed in 2022 and a $499,651 grant",
+   "fundingCr": 23.13,
+   "history": [],
+   "hq": "Bengaluru",
+   "institutional": "Yes",
+   "investors": "Bharat Innovation Fund, Axilor Ventures; Gates Foundation (grant)",
+   "ip": "Five patent applications, by the company's account",
+   "kind": "live",
+   "lastFundingDate": "2026-12-07",
+   "lastRound": "Pre-Series A",
+   "legal": "Algorithmic Biologics Private Limited",
+   "meet": "Independent technical review by a major foundation.",
+   "missing": "Paying customers; revenue from Tapestry; clinical study plan",
+   "model": "Test software and kits",
+   "name": "Algorithmic Biologics",
+   "next": "Meet the founders and ask for paying customers",
+   "origin": "agent",
+   "pass": "Years in, commercial use is unclear.",
+   "questions": [
+    "What revenue does Tapestry bring in?",
+    "When will the tuberculosis test have clinical data?",
+    "Which private use has the best margin?"
+   ],
+   "ratings": {
+    "B": 4,
+    "C": 4,
+    "D": 3,
+    "E": 2,
+    "F": 3,
+    "G": 3
+   },
+   "reasons": {
+    "B": "A computing specialist is paired with a founder from a genomics company, and both fit the problem.",
+    "C": "The method works on existing lab machines and is protected by patent filings. A major foundation reviewed and funded it.",
+    "D": "Resistance testing is a real need. Buyers are mainly public programmes with low prices.",
+    "E": "The test is at an early stage, and no paying customers were found.",
+    "F": "Software and kits need less capital than new machines.",
+    "G": "Grant money extends the runway, and an equity round could follow test data."
+   },
+   "researched": "2026-12-23",
+   "risks": "Low public prices and a long validation.",
+   "scores": [
+    {
+     "at": "2026-12-22T19:59:37Z",
+     "coverage": 1,
+     "date": "2026-12-23",
+     "low": 71,
+     "score": 71,
+     "ver": "1.0"
+    }
+   ],
+   "sector": "Healthcare and Life Sciences",
+   "sector2": "DeepTech and Industrial",
+   "source": "Gates Foundation",
+   "sourceCat": "Government or grant",
+   "stage": "Pre-Series A",
+   "sub": "Medical devices and MedTech",
+   "tags": [
+    "Molecular diagnostics",
+    "PCR",
+    "Tuberculosis"
+   ],
+   "thesis": "Cheaper multi-gene testing on existing machines could spread well beyond tuberculosis.",
+   "traction": "Tapestry product; customer numbers not found",
+   "updated": "2026-12-23",
+   "whyNow": "The new funding pays for a test that could prove the method in public health.",
+   "lastRoundCr": 23.13
+  },
+  "companies/DEMO-0002": {
+   "name": "CraftifAI",
+   "hq": "Bengaluru",
+   "country": "India",
+   "founded": 2024,
+   "sector": "AI and Enterprise Technology",
+   "sector2": "DeepTech and Industrial",
+   "sub": "Vertical AI",
+   "model": "Business software",
+   "desc": "Uses AI agents to write and test software for chips and connected devices.",
+   "founders": "Pratik Sharda, Yashwant Dagar",
+   "founderBg": "Sharda is a former PhonePe executive with embedded systems experience. Dagar was a senior design engineer at Xilinx.",
+   "stage": "Seed",
+   "funding": "$3m",
+   "fundingCr": 27.75,
+   "lastRound": "Seed",
+   "lastRoundCr": 27.75,
+   "lastFundingDate": "2026-02-18",
+   "investors": "Ankur Capital, IvyCap Ventures, Capital-A, Antler",
+   "raising": "No current information",
+   "institutional": "Yes",
+   "traction": "Selected from 2,500 applicants for a Google accelerator",
+   "diff": "One tool across different chip makers, by the company's account",
+   "source": "Google for Startups accelerator list",
+   "sourceCat": "Accelerator programme",
+   "tags": [
+    "Embedded software",
+    "Firmware",
+    "Edge AI"
+   ],
+   "thesis": "Every connected device needs software written for its chip. A tool that works across chips could become part of each new product.",
+   "whyNow": "AI coding tools now reach firmware, where engineers are scarce.",
+   "risks": "Chip makers give away their own tools, and large coding assistants may add this.",
+   "meet": "The founders have done this work for chip customers.",
+   "critical": "How many device makers pay for it, and for how many projects?",
+   "questions": [
+    "Which customers ship products built with it?",
+    "How does it do on chips it has not seen?",
+    "What stops a chip maker offering the same?"
+   ],
+   "missing": "Customers; revenue; accuracy tests",
+   "next": "Ask for a demonstration on an unfamiliar chip",
+   "origin": "agent",
+   "kind": "live",
+   "discovered": "2026-12-23",
+   "researched": "2026-12-23",
+   "evidence": [
+    {
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "cat": "Accelerator",
+     "claim": "One of 20 companies in the Google for Startups Accelerator: India 2026",
+     "title": "Meet the 20 startups in Google's 2026 India accelerator",
+     "pub": "Inc42",
+     "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+     "pdate": "2026-07-09",
+     "conflict": ""
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "status": "Verified",
+     "rel": "Medium",
+     "cat": "Funding",
+     "claim": "$3m seed led by Ankur Capital with IvyCap Ventures, Capital-A and Antler",
+     "title": "CraftifAI raises $3 million",
+     "pub": "Indian Startup News",
+     "url": "https://indianstartupnews.com/funding/genai-powered-platform-craftifai-raises-3-million-to-expand-its-engineering-go-to-market-teams-11121296",
+     "pdate": "2026-02-18",
+     "conflict": ""
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "status": "Verified",
+     "rel": "Medium",
+     "cat": "Funding",
+     "claim": "$3m seed in February 2026 with the same investors",
+     "title": "CraftifAI uses agentic AI for physical devices",
+     "pub": "YourStory",
+     "url": "https://yourstory.com/2026/10/tech30-craftifai-agentic-ai-software-development-physical-devices",
+     "pdate": "2026-10-12",
+     "conflict": ""
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "status": "Single source",
+     "rel": "Medium",
+     "cat": "Founders",
+     "claim": "Sharda worked at PhonePe, and Dagar was a senior system design engineer at Xilinx",
+     "title": "CraftifAI raises $3 million",
+     "pub": "Indian Startup News",
+     "url": "https://indianstartupnews.com/funding/genai-powered-platform-craftifai-raises-3-million-to-expand-its-engineering-go-to-market-teams-11121296",
+     "pdate": "2026-02-18",
+     "conflict": ""
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Conflicting",
+     "rel": "Medium",
+     "cat": "Company",
+     "claim": "Founded in 2024",
+     "title": "Meet the 20 startups in Google's 2026 India accelerator",
+     "pub": "Inc42",
+     "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/",
+     "pdate": "2026-07-09",
+     "conflict": "YourStory and Indian Startup News say 2025"
+    }
+   ],
+   "events": [
+    {
+     "found": "2026-12-23",
+     "material": true,
+     "date": "2026-07-09",
+     "cat": "Accelerator",
+     "text": "Joined the Google for Startups Accelerator: India 2026",
+     "url": "https://inc42.com/buzz/meet-the-20-startups-selected-for-googles-india-startup-accelerator-2026/"
+    },
+    {
+     "found": "2026-12-23",
+     "material": true,
+     "date": "2026-02-18",
+     "cat": "Funding",
+     "type": "equity",
+     "round": "Seed",
+     "amount": 3,
+     "currency": "USD m",
+     "cr": 27.75,
+     "text": "Seed: $3m led by Ankur Capital",
+     "url": "https://indianstartupnews.com/funding/genai-powered-platform-craftifai-raises-3-million-to-expand-its-engineering-go-to-market-teams-11121296",
+     "also": [
+      "https://yourstory.com/2026/10/tech30-craftifai-agentic-ai-software-development-physical-devices"
+     ]
+    }
+   ],
+   "history": [],
+   "scores": [
+    {
+     "date": "2026-12-23",
+     "at": "2026-12-23T11:06:43Z",
+     "ver": "1.0",
+     "score": 74.1,
+     "coverage": 0.85,
+     "low": 63.0
+    }
+   ],
+   "flags": {
+    "accelerator": true
+   },
+   "ratings": {
+    "B": 4,
+    "C": 3,
+    "D": 4,
+    "E": null,
+    "F": 3,
+    "G": 2
+   },
+   "reasons": {
+    "B": "One founder built embedded systems and the other designed for chip customers at Xilinx.",
+    "C": "Working across chip families is hard, but no independent accuracy test was found.",
+    "D": "Device makers worldwide write this software by hand, and engineers are scarce.",
+    "E": "No customer, usage or revenue figure was found, so this is left out.",
+    "F": "Software can sell worldwide with little capital.",
+    "G": "The seed closed in February and no new round was found."
+   },
+   "updated": "2026-12-23"
+  },
+  "companies/DEMO-0003": {
+   "country": "India",
+   "critical": "Which robot maker has tested the joint for 1,000 hours?",
+   "desc": "Makes robot joints that combine motor, gearbox, sensors, electronics and control software.",
+   "diff": "Dual position sensing and a 25 kHz control loop, by the company's account",
+   "discovered": "2026-12-23",
+   "events": [
+    {
+     "cat": "Funding",
+     "date": "2026-11-24",
+     "found": "2026-12-23",
+     "material": true,
+     "text": "Seed: ₹22.36 crore",
+     "url": "https://inc42.com/buzz/cosine-robots-bags-%E2%82%B922-4-cr-to-scale-robotics-hardware-production/",
+     "also": [
+      "https://dailyaibrief.com/news/cosine-robots-raises-rs-22-crore-servo-actuators-e9C4B7dc"
+     ],
+     "cr": 22.36,
+     "amount": 22.36,
+     "currency": "INR cr",
+     "type": "equity"
+    }
+   ],
+   "evidence": [
+    {
+     "cat": "Funding",
+     "claim": "₹22.36 crore led by Avaana Capital",
+     "conflict": "",
+     "pdate": "2026-11-25",
+     "pub": "AI Brief",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "rel": "Medium",
+     "status": "Verified",
+     "title": "Cosine Robots raises Rs 22.36 crore to make robot joint actuators",
+     "url": "https://dailyaibrief.com/news/cosine-robots-raises-rs-22-crore-servo-actuators-e9C4B7dc"
+    },
+    {
+     "cat": "Founders",
+     "claim": "Koshy spent nearly eight years at Amazon and Google. Thomas worked at Cron AI and co-founded AtomBrush",
+     "conflict": "",
+     "pdate": "2026-11-25",
+     "pub": "AI Brief",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "rel": "Medium",
+     "status": "Single source",
+     "title": "Cosine Robots raises Rs 22.36 crore to make robot joint actuators",
+     "url": "https://dailyaibrief.com/news/cosine-robots-raises-rs-22-crore-servo-actuators-e9C4B7dc"
+    },
+    {
+     "cat": "Technology",
+     "claim": "Dual position sensing and a 25 kHz control loop",
+     "conflict": "",
+     "pdate": "2026-11-25",
+     "pub": "AI Brief",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "rel": "Medium",
+     "status": "Company-reported",
+     "title": "Cosine Robots raises Rs 22.36 crore to make robot joint actuators",
+     "url": "https://dailyaibrief.com/news/cosine-robots-raises-rs-22-crore-servo-actuators-e9C4B7dc"
+    },
+    {
+     "cat": "Company",
+     "claim": "Founded in 2023",
+     "conflict": "Inc42 says 2024",
+     "pdate": "2026-11-25",
+     "pub": "AI Brief",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "rel": "Medium",
+     "status": "Conflicting",
+     "title": "Cosine Robots raises Rs 22.36 crore to make robot joint actuators",
+     "url": "https://dailyaibrief.com/news/cosine-robots-raises-rs-22-crore-servo-actuators-e9C4B7dc"
+    },
+    {
+     "cat": "Product",
+     "claim": "Actuator launch targeted for February 2027",
+     "conflict": "",
+     "pdate": "2026-11-24",
+     "pub": "Peepals Global",
+     "rdate": "2026-12-23",
+     "read": "Search extract",
+     "rel": "Low",
+     "status": "Single source",
+     "title": "Cosine Robots raises Rs 22.36 crore for robot actuators",
+     "url": "https://peepalsglobal.com/business/article/cosine-robots-raises-rs-22-36-crore-actuators-avaana-2026-11-24"
+    },
+    {
+     "cat": "Market",
+     "claim": "New Chinese export licences for certain integrated robot actuators take effect on 29 December, according to Westmag",
+     "pdate": "2026-12-15",
+     "pub": "AI Insider",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "rel": "Medium",
+     "status": "Single source",
+     "title": "Westmag Raises $80M",
+     "url": "https://theaiinsider.tech/2026/12/15/westmag-raises-80m-in-series-a-funding-to-expand-us-production-of-robot-actuators-and-drone-motors/"
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Verified",
+     "rel": "Medium",
+     "cat": "Funding",
+     "claim": "₹22.4 crore (about $2.4m) led by Avaana Capital with WEH Ventures",
+     "title": "Cosine Robots bags ₹22.4 crore",
+     "pub": "Inc42",
+     "url": "https://inc42.com/buzz/cosine-robots-bags-%E2%82%B922-4-cr-to-scale-robotics-hardware-production/",
+     "pdate": "2026-11-24",
+     "conflict": ""
+    },
+    {
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Conflicting",
+     "rel": "Medium",
+     "cat": "Company",
+     "claim": "Founded in 2024",
+     "title": "Cosine Robots bags ₹22.4 crore",
+     "pub": "Inc42",
+     "url": "https://inc42.com/buzz/cosine-robots-bags-%E2%82%B922-4-cr-to-scale-robotics-hardware-production/",
+     "pdate": "2026-11-24",
+     "conflict": "AI Brief says 2023"
+    }
+   ],
+   "flags": {},
+   "founded": 2023,
+   "founderBg": "Koshy spent nearly eight years at Amazon and Google. Thomas built mechanical systems at Cron AI and co-founded AtomBrush.",
+   "founders": "Kiran Mathew Koshy, Delip Thomas",
+   "funding": "₹22.36 crore",
+   "fundingCr": 22.36,
+   "history": [],
+   "hq": "Bengaluru",
+   "institutional": "Yes",
+   "investors": "Avaana Capital, WEH Ventures",
+   "kind": "live",
+   "lastFundingDate": "2026-11-24",
+   "lastRound": "Seed",
+   "lastRoundCr": 22.36,
+   "legal": "",
+   "linkedin": "",
+   "meet": "A key component for many robot makers, rather than one more robot.",
+   "missing": "Customer tests; price against imports; production yield",
+   "model": "Component sales",
+   "name": "Cosine Robots",
+   "next": "Visit the lab and speak to two robot makers",
+   "origin": "agent",
+   "pass": "Reliability at volume is unproven.",
+   "questions": [
+    "Which customers are testing now, and against which imported part?",
+    "What does a joint cost at 1,000 units?",
+    "What failed first in life testing?"
+   ],
+   "raising": "No current information",
+   "ratings": {
+    "B": 4,
+    "C": 4,
+    "D": 4,
+    "E": 2,
+    "F": 3,
+    "G": 3
+   },
+   "reasons": {
+    "B": "One founder brings software depth and the other has built robot mechanics and started a company before.",
+    "C": "Owning motor, gearbox, electronics and control together is difficult and lets the team tune cost and precision.",
+    "D": "Every robot needs several joints, and most precise ones are imported. Export demand is broad.",
+    "E": "No customer or order has been disclosed, and the main launch is still ahead.",
+    "F": "Component sales can repeat. Precision production needs capital and yield control.",
+    "G": "The round has closed, but the launch gives a clear checkpoint."
+   },
+   "researched": "2026-12-23",
+   "risks": "No disclosed customers. Chinese suppliers are cheap and fast.",
+   "scores": [
+    {
+     "coverage": 1,
+     "date": "2026-12-23",
+     "low": 74,
+     "score": 74,
+     "ver": "1.0"
+    }
+   ],
+   "sector": "DeepTech and Industrial",
+   "sector2": "",
+   "source": "Indian Startup News",
+   "sourceCat": "Startup and business news",
+   "stage": "Seed",
+   "sub": "Robotics components",
+   "tags": [
+    "Servo actuators",
+    "motion control"
+   ],
+   "thesis": "Robots need many precise joints. An Indian supplier with its own full design could win on cost and lead time, then export.",
+   "traction": "Five models listed; launch reported for February 2027",
+   "updated": "2026-12-23",
+   "website": "",
+   "whyNow": "China is reported to require export licences for some robot actuators from 29 December 2026, so buyers need other suppliers."
+  },
+  "companies/DEMO-0004": {
+   "country": "India",
+   "kind": "synthetic",
+   "origin": "agent",
+   "discovered": "2026-12-23",
+   "researched": "2026-12-23",
+   "updated": "2026-12-23",
+   "history": [],
+   "flags": {},
+   "name": "Lumora Photonics",
+   "legal": "Lumora Photonics Private Limited",
+   "website": "https://lumora.example",
+   "hq": "Pune",
+   "founded": 2024,
+   "sector": "DeepTech and Industrial",
+   "sub": "Photonics and optical technology",
+   "desc": "Fictional. Makes light-based chips that link computers in data centres.",
+   "founders": "Ira Deshpande, Kabir Rao",
+   "founderBg": "Fictional optics researchers.",
+   "stage": "Seed",
+   "funding": "₹9 crore",
+   "fundingCr": 9,
+   "lastRound": "Seed",
+   "lastRoundCr": 9,
+   "lastFundingDate": "2026-06-18",
+   "investors": "Fictional Seed Fund",
+   "institutional": "Yes",
+   "traction": "Two laboratory prototypes",
+   "source": "Invented for the demo",
+   "sourceCat": "Startup and business news",
+   "tags": [
+    "Photonics"
+   ],
+   "thesis": "Data centres need faster links that use less power.",
+   "whyNow": "AI computing is raising demand for links.",
+   "risks": "No customer has paid yet. Making chips is costly.",
+   "meet": "A rare technical team.",
+   "critical": "Who will place the first paid order?",
+   "missing": "Customer tests; production yield",
+   "next": "Ask for a customer reference",
+   "questions": [
+    "Who tests it now?",
+    "What yield do you reach?"
+   ],
+   "evidence": [
+    {
+     "cat": "Funding",
+     "claim": "₹9 crore seed from Fictional Seed Fund",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/lumora-seed",
+     "pdate": "2026-06-18",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "conflict": ""
+    },
+    {
+     "cat": "Technology",
+     "claim": "Two laboratory prototypes",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/lumora-lab",
+     "pdate": "2026-08-02",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "conflict": ""
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-06-18",
+     "found": "2026-12-23",
+     "cat": "Funding",
+     "type": "equity",
+     "round": "Seed",
+     "amount": 9,
+     "currency": "INR cr",
+     "cr": 9,
+     "text": "Seed: ₹9 crore from Fictional Seed Fund",
+     "url": "https://example.com/lumora-seed",
+     "material": true
+    }
+   ],
+   "ratings": {
+    "B": 4,
+    "C": 4,
+    "D": 4,
+    "E": 1,
+    "F": 2,
+    "G": 3
+   },
+   "reasons": {
+    "B": "Both founders worked on optical chips.",
+    "C": "Working prototypes are hard to copy.",
+    "D": "Data centres everywhere need this.",
+    "E": "No customer or order.",
+    "F": "Chip making needs capital.",
+    "G": "Funded for about a year."
+   },
+   "scores": []
+  },
+  "companies/DEMO-0005": {
+   "country": "India",
+   "kind": "synthetic",
+   "origin": "agent",
+   "discovered": "2026-12-23",
+   "researched": "2026-12-23",
+   "updated": "2026-12-23",
+   "history": [],
+   "flags": {},
+   "name": "Nadivue Diagnostics",
+   "hq": "Kochi",
+   "founded": 2025,
+   "sector": "Healthcare and Life Sciences",
+   "sub": "Medical devices and MedTech",
+   "desc": "Fictional. A wrist device that screens for stiff arteries in small clinics.",
+   "founders": "Asha Pillai, Ravi Menon",
+   "stage": "Pre-seed",
+   "funding": "₹1.2 crore",
+   "fundingCr": 1.2,
+   "lastFundingDate": "2026-11-05",
+   "investors": "Angel investors",
+   "institutional": "No",
+   "source": "Invented for the demo",
+   "sourceCat": "Network referral",
+   "tags": [
+    "Screening"
+   ],
+   "thesis": "Clinics need a cheap first test.",
+   "risks": "The buyer is unclear.",
+   "meet": "Three hospital pilots.",
+   "critical": "Who pays after the pilots?",
+   "missing": "Clinical data",
+   "next": "Read the pilot data",
+   "questions": [
+    "Who pays?"
+   ],
+   "evidence": [
+    {
+     "cat": "Clinical",
+     "claim": "Pilots at three hospitals",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/nadivue-pilot",
+     "pdate": "2026-11-05",
+     "rdate": "2026-12-23",
+     "read": "Full page",
+     "status": "Single source",
+     "rel": "Medium",
+     "conflict": ""
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-05",
+     "found": "2026-12-23",
+     "cat": "Funding",
+     "type": "equity",
+     "round": "Pre-seed",
+     "amount": 1.2,
+     "currency": "INR cr",
+     "cr": 1.2,
+     "text": "Pre-seed: ₹1.2 crore",
+     "url": "https://example.com/nadivue-round",
+     "material": true
+    }
+   ],
+   "ratings": {
+    "B": 3,
+    "C": 3,
+    "D": 4,
+    "E": 2,
+    "F": 3,
+    "G": 3
+   },
+   "reasons": {
+    "B": "A doctor and an engineer.",
+    "C": "One patent filing.",
+    "D": "Heart disease screening is a large need.",
+    "E": "Pilots are unpaid.",
+    "F": "Device plus test fee.",
+    "G": "Raising soon."
+   },
+   "scores": []
+  },
+  "meetings/MT-demo": {
+   "company": "DEMO-0005",
+   "date": "2026-12-15",
+   "type": "Founder meeting",
+   "people": "Asha Pillai, Ravi Menon",
+   "summary": "Invented. First call about the wrist device.",
+   "claims": "Three hospital pilots.",
+   "observations": "Strong engineer. The buyer is unclear.",
+   "questions": "Who pays after the pilots?",
+   "next": "Founder sends pilot data",
+   "followUp": "2027-01-05",
+   "done": false,
+   "at": "2026-12-23T09:00:00Z"
+  },
+  "referrals/RF-demo": {
+   "company": "DEMO-0005",
+   "name": "Nadivue Diagnostics",
+   "from": "Meera Iyer (invented)",
+   "date": "2026-12-10",
+   "notes": "Invented referral.",
+   "status": "Matched"
+  },
+  "links/LK-demo": {
+   "name": "Deal Review (sample)",
+   "url": "https://claude.ai/artifact/sample-deal-review",
+   "slug": "sample-deal-review",
+   "kind": "Deal Review",
+   "access": "read",
+   "when": "manual",
+   "purpose": "Check announced rounds against what we found",
+   "desc": "A sample connection. It does not open a real artifact.",
+   "shared": "",
+   "coll": "deals",
+   "scope": {
+    "types": [
+     "Funding",
+     "Company facts"
+    ],
+    "sectors": [],
+    "companies": []
+   },
+   "out": [
+    "name",
+    "website",
+    "sector",
+    "stage",
+    "desc"
+   ],
+   "map": {},
+   "paused": false,
+   "off": false,
+   "created": "2026-12-23T09:00:00Z"
+  },
+  "linkstatus/LK-demo": {
+   "read": "ok",
+   "write": "untested",
+   "lastTry": "2026-12-23T09:00:00Z",
+   "lastSync": "2026-12-23T09:00:00Z",
+   "method": "Changes file",
+   "error": null,
+   "message": "",
+   "in": 1,
+   "out": 0
+  },
+  "incoming/IN-LK-demo-dr-001-20261220": {
+   "link": "LK-demo",
+   "record": "dr-001",
+   "rev": "2026-12-20",
+   "name": "LMR Photonics",
+   "kind": "synthetic",
+   "facts": {
+    "name": "LMR Photonics",
+    "legal": "Lumora Photonics Private Limited",
+    "sector": "DeepTech and Industrial",
+    "stage": "Seed",
+    "investors": "Fictional Seed Fund"
+   },
+   "events": [
+    {
+     "cat": "Funding",
+     "type": "equity",
+     "date": "2026-06-20",
+     "round": "Seed",
+     "amount": 9,
+     "currency": "INR cr",
+     "cr": 9,
+     "text": "Seed: ₹9 crore, Fictional Seed Fund",
+     "url": "https://example.com/deal-list",
+     "also": []
+    }
+   ],
+   "evidence": [
+    {
+     "cat": "Funding",
+     "claim": "Seed: ₹9 crore, Fictional Seed Fund",
+     "title": "Invented source",
+     "pub": "Invented for the demo",
+     "url": "https://example.com/deal-list",
+     "pdate": "2026-06-20",
+     "read": "Search extract",
+     "status": "Single source"
+    }
+   ],
+   "meeting": null,
+   "from": "",
+   "date": "2026-12-20",
+   "origin": "",
+   "use": "prospect",
+   "role": "",
+   "status": "new",
+   "at": "2026-12-23T09:00:00Z"
+  },
+  "synclog/SY-demo": {
+   "link": "LK-demo",
+   "at": "2026-12-23T09:00:00Z",
+   "by": "",
+   "act": "Changes file read",
+   "note": "Sample",
+   "in": 1
+  },
+  "runs/RUN-demo": {
+   "date": "2026-12-23",
+   "type": "Sourcing",
+   "finished": "2026-12-23T11:06:43Z",
+   "sectors": [
+    {
+     "sector": "Healthcare and Life Sciences",
+     "searches": 2,
+     "new": 2,
+     "known": 0,
+     "themes": [
+      "Government grants"
+     ]
+    },
+    {
+     "sector": "AI and Enterprise Technology",
+     "searches": 3,
+     "new": 1,
+     "known": 0,
+     "themes": [
+      "Enterprise workflows"
+     ]
+    },
+    {
+     "sector": "DeepTech and Industrial",
+     "searches": 3,
+     "new": 2,
+     "known": 0,
+     "themes": [
+      "Robotics components"
+     ]
+    }
+   ],
+   "counts": {
+    "discovered": 5,
+    "new": 5,
+    "updated": 0,
+    "unchanged": 0,
+    "duplicates": 0,
+    "possible": 0,
+    "priority": 0,
+    "watchlist": 0,
+    "reconsider": 0
+   },
+   "changes": []
+  },
+  "schedules/SCH-demo": {
+   "name": "Robotics and semiconductors",
+   "start": "2026-12-24",
+   "n": 2,
+   "unit": "days",
+   "days": [],
+   "time": "02:00",
+   "tz": "Asia/Kolkata",
+   "end": "",
+   "follow": "mandate",
+   "state": "simulated",
+   "err": "",
+   "xlsx": true,
+   "drive": "",
+   "scope": {
+    "mode": "more",
+    "areas": [
+     "u:Robotics and automation",
+     "u:Semiconductors"
+    ],
+    "budget": 40
+   },
+   "created": "2026-12-23T09:00:00Z",
+   "updated": "2026-12-23T09:00:00Z",
+   "by": ""
+  }
+ },
+ "batch": {
+  "companies": [
+   {
+    "name": "Kelvara Robotics",
+    "kind": "synthetic",
+    "hq": "Coimbatore",
+    "country": "India",
+    "founded": 2025,
+    "sector": "DeepTech and Industrial",
+    "sub": "Robotics and automation",
+    "desc": "Fictional. A robot arm for small foundries.",
+    "founders": "Dev Narayan",
+    "stage": "Pre-seed",
+    "source": "Invented for the demo",
+    "sourceCat": "Research institution or incubator",
+    "evidence": [
+     {
+      "cat": "Company",
+      "claim": "Joined a university incubator",
+      "title": "Invented source",
+      "pub": "Invented for the demo",
+      "url": "https://example.com/kelvara",
+      "pdate": "2026-12-28",
+      "rdate": "2026-12-23",
+      "read": "Full page",
+      "status": "Single source",
+      "rel": "Medium",
+      "conflict": ""
+     }
+    ],
+    "events": []
+   },
+   {
+    "name": "LMR Photonics Pvt Ltd",
+    "legal": "Lumora Photonics Private Limited",
+    "sector": "DeepTech and Industrial",
+    "kind": "synthetic",
+    "evidence": [
+     {
+      "cat": "Funding",
+      "claim": "Lumora raised ₹9 crore, a second report",
+      "title": "Invented source",
+      "pub": "Invented for the demo",
+      "url": "https://example.com/lumora-second-report",
+      "pdate": "2026-07-02",
+      "rdate": "2026-12-23",
+      "read": "Full page",
+      "status": "Single source",
+      "rel": "Medium",
+      "conflict": ""
+     }
+    ],
+    "events": [
+     {
+      "date": "2026-07-02",
+      "cat": "Funding",
+      "type": "equity",
+      "round": "Seed",
+      "amount": 9,
+      "currency": "INR cr",
+      "cr": 9,
+      "text": "Lumora Photonics raises ₹9 crore",
+      "url": "https://example.com/lumora-second-report"
+     }
+    ]
+   },
+   {
+    "name": "Lumora Photonics",
+    "website": "https://lumora.example",
+    "sector": "DeepTech and Industrial",
+    "kind": "synthetic",
+    "hq": "Bengaluru",
+    "evidence": [
+     {
+      "cat": "Company",
+      "claim": "Registered office is in Bengaluru, not Pune",
+      "title": "Invented source",
+      "pub": "Invented for the demo",
+      "url": "https://example.com/lumora-registry",
+      "pdate": "2026-12-29",
+      "rdate": "2026-12-23",
+      "read": "Full page",
+      "status": "Single source",
+      "rel": "Medium",
+      "conflict": ""
+     },
+     {
+      "cat": "Customer",
+      "claim": "First paid order from a data centre operator",
+      "title": "Invented source",
+      "pub": "Invented for the demo",
+      "url": "https://example.com/lumora-order",
+      "pdate": "2026-12-30",
+      "rdate": "2026-12-23",
+      "read": "Full page",
+      "status": "Single source",
+      "rel": "Medium",
+      "conflict": ""
+     }
+    ],
+    "events": [
+     {
+      "date": "2026-12-30",
+      "cat": "Commercial",
+      "text": "First paid order from a data centre operator",
+      "url": "https://example.com/lumora-order"
+     }
+    ],
+    "conditionsMet": [
+     {
+      "condition": "Signs a paying customer",
+      "words": [
+       "customer",
+       "order",
+       "paying"
+      ],
+      "finding": "First paid order from a data centre operator",
+      "url": "https://example.com/lumora-order"
+     }
+    ]
+   }
+  ],
+  "sectors": [
+   {
+    "sector": "DeepTech and Industrial",
+    "searches": 1,
+    "themes": [
+     "Second batch"
+    ]
+   }
+  ]
+ },
+ "external": {
+  "name": "Lumen Bridge",
+  "kind": "synthetic",
+  "website": "https://lumenbridge.example",
+  "hq": "Trondheim",
+  "country": "Norway",
+  "founded": 2022,
+  "sector": "DeepTech and Industrial",
+  "desc": "Fictional. Optical links between servers, sold as a finished module.",
+  "buyer": "Data centre operators",
+  "founders": "Ingrid Solberg, Jonas Lie (invented)",
+  "founderBg": "Both built optical modules before.",
+  "stage": "Series A",
+  "funding": "US$14 million",
+  "lastFundingDate": "2026-05-12",
+  "investors": "Invented Nordic Fund",
+  "traction": "Two paid trials",
+  "revenue": "US$0.4 million in 2025",
+  "model": "Hardware sales",
+  "ip": "Three patent applications",
+  "maturity": "Product in paid trials",
+  "customers": "Two unnamed operators, company-reported",
+  "diff": "Finished module, not only a chip",
+  "risks": "Module makers with scale could copy the design.",
+  "critical": "What does one module cost at volume?",
+  "ratings": {
+   "B": 4,
+   "C": 3,
+   "D": 4,
+   "E": 3,
+   "F": null,
+   "G": 3
+  },
+  "reasons": {
+   "B": "Built this product type before.",
+   "C": "Patent applications, not grants.",
+   "D": "Same buyers worldwide.",
+   "E": "Two paid trials.",
+   "F": "",
+   "G": "Demand is rising now."
+  },
+  "evidence": [
+   {
+    "cat": "Funding",
+    "claim": "US$14 million Series A",
+    "title": "Invented source",
+    "pub": "Invented for the demo",
+    "url": "https://example.com/lumen-bridge-round",
+    "pdate": "2026-05-12",
+    "rdate": "2026-12-23",
+    "read": "Full page",
+    "status": "Single source",
+    "rel": "Medium",
+    "conflict": ""
+   },
+   {
+    "cat": "Traction",
+    "claim": "Two paid trials with operators",
+    "title": "Invented source",
+    "pub": "Invented for the demo",
+    "url": "https://example.com/lumen-bridge-trials",
+    "pdate": "2026-09-30",
+    "rdate": "2026-12-23",
+    "read": "Full page",
+    "status": "Single source",
+    "rel": "Medium",
+    "conflict": ""
+   }
+  ]
+ }
+}

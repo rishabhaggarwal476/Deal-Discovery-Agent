@@ -1,0 +1,24 @@
+{
+ "note": "Example only. It is not active, holds no task number and runs nothing.",
+ "name": "Robotics and semiconductors",
+ "start": "2027-01-29",
+ "time": "02:00",
+ "tz": "Asia/Kolkata",
+ "n": 2,
+ "unit": "days",
+ "days": [],
+ "end": "",
+ "scope": {
+  "mode": "more",
+  "areas": [
+   "u:Robotics and automation",
+   "u:Semiconductors"
+  ],
+  "budget": 40
+ },
+ "follow": "mandate",
+ "xlsx": true,
+ "drive": "",
+ "state": "paused",
+ "task": null
+}
